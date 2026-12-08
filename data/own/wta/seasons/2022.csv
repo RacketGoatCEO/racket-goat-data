@@ -1,0 +1,98 @@
+year,event,tier,date,round,winner,loser,winner_seed,loser_seed,source
+2022,Adelaide 1,A,2022-01-03,F,Ashleigh Barty,Elena Rybakina,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Melbourne Summer Set 1,B,2022-01-03,F,Simona Halep,Veronika Kudermetova,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Melbourne Summer Set 2,B,2022-01-03,F,Amanda Anisimova,Aliaksandra Sasnovich,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Sydney,A,2022-01-10,F,Paula Badosa,Barbora Krejčíková,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Adelaide 2,B,2022-01-10,F,Madison Keys,Alison Riske,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Australian Open,G,2022-01-17,F,Ashleigh Barty,Danielle Collins,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Australian Open,G,2022-01-17,SF,,Madison Keys,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Australian Open,G,2022-01-17,SF,,Iga Świątek,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Australian Open,G,2022-01-17,QF,,Jessica Pegula,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Australian Open,G,2022-01-17,QF,,Barbora Krejčíková,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Australian Open,G,2022-01-17,QF,,Alizé Cornet,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Australian Open,G,2022-01-17,QF,,Kaia Kanepi,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,St. Petersburg,A,2022-02-07,F,Anett Kontaveit,Maria Sakkari,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Dubai,A,2022-02-14,F,Jeļena Ostapenko,Veronika Kudermetova,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Doha,M,2022-02-21,F,Iga Świątek,Anett Kontaveit,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Doha,M,2022-02-21,SF,,Maria Sakkari,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Doha,M,2022-02-21,SF,,Jeļena Ostapenko,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Guadalajara (Zapopan),B,2022-02-21,F,Sloane Stephens,Marie Bouzková,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Lyon,B,2022-02-28,F,Zhang Shuai,Dayana Yastremska,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Monterrey,B,2022-02-28,F,Leylah Fernandez,Camila Osorio,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Indian Wells,M,2022-03-07,F,Iga Świątek,Maria Sakkari,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Indian Wells,M,2022-03-07,SF,,Simona Halep,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Indian Wells,M,2022-03-07,SF,,Paula Badosa,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Miami,M,2022-03-21,F,Iga Świątek,Naomi Osaka,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Miami,M,2022-03-21,SF,,Belinda Bencic,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Miami,M,2022-03-21,SF,,Jessica Pegula,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Charleston,A,2022-04-04,F,Belinda Bencic,Ons Jabeur,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Bogotá,B,2022-04-04,F,Tatjana Maria,Laura Pigossi,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Stuttgart,A,2022-04-18,F,Iga Świątek,Aryna Sabalenka,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Istanbul,B,2022-04-18,F,Anastasia Potapova,Veronika Kudermetova,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Madrid,M,2022-04-25,F,Ons Jabeur,Jessica Pegula,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Madrid,M,2022-04-25,SF,,Jil Teichmann,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Madrid,M,2022-04-25,SF,,Ekaterina Alexandrova,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Rome,M,2022-05-09,F,Iga Świątek,Ons Jabeur,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Rome,M,2022-05-09,SF,,Aryna Sabalenka,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Rome,M,2022-05-09,SF,,Daria Kasatkina,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Rabat,B,2022-05-16,F,Martina Trevisan,Claire Liu,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Strasbourg,B,2022-05-16,F,Angelique Kerber,Kaja Juvan,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,French Open,G,2022-05-23,F,Iga Świątek,Coco Gauff,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,French Open,G,2022-05-23,SF,,Daria Kasatkina,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,French Open,G,2022-05-23,SF,,Martina Trevisan,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,French Open,G,2022-05-23,QF,,Jessica Pegula,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,French Open,G,2022-05-23,QF,,Veronika Kudermetova,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,French Open,G,2022-05-23,QF,,Leylah Fernandez,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,French Open,G,2022-05-23,QF,,Sloane Stephens,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,'s-Hertogenbosch,B,2022-06-06,F,Ekaterina Alexandrova,Aryna Sabalenka,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Nottingham,B,2022-06-06,F,Beatriz Haddad Maia,Alison Riske,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Berlin,A,2022-06-13,F,Ons Jabeur,Belinda Bencic,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Birmingham,B,2022-06-13,F,Beatriz Haddad Maia,Zhang Shuai,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Eastbourne,A,2022-06-20,F,Petra Kvitová,Jeļena Ostapenko,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Bad Homburg,B,2022-06-20,F,Caroline Garcia,Bianca Andreescu,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Wimbledon,G,2022-06-27,F,Elena Rybakina,Ons Jabeur,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Wimbledon,G,2022-06-27,SF,,Simona Halep,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Wimbledon,G,2022-06-27,SF,,Tatjana Maria,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Wimbledon,G,2022-06-27,QF,,Ajla Tomljanović,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Wimbledon,G,2022-06-27,QF,,Amanda Anisimova,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Wimbledon,G,2022-06-27,QF,,Marie Bouzková,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Wimbledon,G,2022-06-27,QF,,Jule Niemeier,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Lausanne,B,2022-07-11,F,Petra Martić,Olga Danilović,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Budapest,B,2022-07-11,F,Bernarda Pera,Aleksandra Krunić,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Hamburg,B,2022-07-18,F,Bernarda Pera,Anett Kontaveit,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Palermo,B,2022-07-18,F,Irina-Camelia Begu,Lucia Bronzetti,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Warsaw,B,2022-07-25,F,Caroline Garcia,Ana Bogdan,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Prague,B,2022-07-25,F,Marie Bouzková,Anastasia Potapova,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,San Jose,A,2022-08-01,F,Daria Kasatkina,Shelby Rogers,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Washington,B,2022-08-01,F,Liudmila Samsonova,Kaia Kanepi,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Toronto,M,2022-08-08,F,Simona Halep,Beatriz Haddad Maia,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Toronto,M,2022-08-08,SF,,Karolína Plíšková,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Toronto,M,2022-08-08,SF,,Jessica Pegula,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Cincinnati,M,2022-08-15,F,Caroline Garcia,Petra Kvitová,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Cincinnati,M,2022-08-15,SF,,Madison Keys,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Cincinnati,M,2022-08-15,SF,,Aryna Sabalenka,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Cleveland,B,2022-08-22,F,Liudmila Samsonova,Aliaksandra Sasnovich,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Granby,B,2022-08-22,F,Daria Kasatkina,Daria Saville,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,US Open,G,2022-08-29,F,Iga Świątek,Ons Jabeur,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,US Open,G,2022-08-29,SF,,Aryna Sabalenka,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,US Open,G,2022-08-29,SF,,Caroline Garcia,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,US Open,G,2022-08-29,QF,,Jessica Pegula,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,US Open,G,2022-08-29,QF,,Karolína Plíšková,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,US Open,G,2022-08-29,QF,,Coco Gauff,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,US Open,G,2022-08-29,QF,,Ajla Tomljanović,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Portorož,B,2022-09-12,F,Kateřina Siniaková,Elena Rybakina,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Chennai,B,2022-09-12,F,Linda Fruhvirtová,Magda Linette,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Tokyo,A,2022-09-19,F,Liudmila Samsonova,Zheng Qinwen,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Seoul,B,2022-09-19,F,Ekaterina Alexandrova,Jeļena Ostapenko,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Parma,B,2022-09-26,F,Mayar Sherif,Maria Sakkari,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Tallinn,B,2022-09-26,F,Barbora Krejčíková,Anett Kontaveit,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Ostrava,A,2022-10-03,F,Barbora Krejčíková,Iga Świątek,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Monastir,B,2022-10-03,F,Elise Mertens,Alizé Cornet,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,San Diego,A,2022-10-10,F,Iga Świątek,Donna Vekić,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Cluj-Napoca,B,2022-10-10,F,Anna Blinkova,Jasmine Paolini,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Guadalajara,M,2022-10-17,F,Jessica Pegula,Maria Sakkari,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Guadalajara,M,2022-10-17,SF,,Victoria Azarenka,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,Guadalajara,M,2022-10-17,SF,,Marie Bouzková,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,WTA Finals,F,2022-10-31,F,Caroline Garcia,Aryna Sabalenka,6,7,https://en.wikipedia.org/wiki/2022_WTA_Finals
+2022,WTA Finals,F,2022-10-31,SF,,Iga Świątek,,,https://en.wikipedia.org/wiki/2022_WTA_Tour
+2022,WTA Finals,F,2022-10-31,SF,,Maria Sakkari,,,https://en.wikipedia.org/wiki/2022_WTA_Tour

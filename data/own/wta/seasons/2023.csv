@@ -1,0 +1,102 @@
+year,event,tier,date,round,winner,loser,winner_seed,loser_seed,source
+2023,Adelaide 1,A,2023-01-02,F,Aryna Sabalenka,Linda Nosková,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Auckland,B,2023-01-02,F,Coco Gauff,Rebeka Masarova,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Adelaide 2,A,2023-01-09,F,Belinda Bencic,Daria Kasatkina,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Hobart,B,2023-01-09,F,Lauren Davis,Elisabetta Cocciaretto,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Australian Open,G,2023-01-16,F,Aryna Sabalenka,Elena Rybakina,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Australian Open,G,2023-01-16,SF,,Victoria Azarenka,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Australian Open,G,2023-01-16,SF,,Magda Linette,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Australian Open,G,2023-01-16,QF,,Jeļena Ostapenko,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Australian Open,G,2023-01-16,QF,,Jessica Pegula,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Australian Open,G,2023-01-16,QF,,Karolína Plíšková,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Australian Open,G,2023-01-16,QF,,Donna Vekić,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Hua Hin,B,2023-01-30,F,Zhu Lin,Lesia Tsurenko,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Lyon,B,2023-01-30,F,Alycia Parks,Caroline Garcia,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Abu Dhabi,A,2023-02-06,F,Belinda Bencic,Liudmila Samsonova,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Linz,B,2023-02-06,F,Anastasia Potapova,Petra Martić,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Doha,A,2023-02-13,F,Iga Świątek,Jessica Pegula,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Dubai,M,2023-02-20,F,Barbora Krejčíková,Iga Świątek,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Dubai,M,2023-02-20,SF,,Coco Gauff,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Dubai,M,2023-02-20,SF,,Jessica Pegula,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Mérida,B,2023-02-20,F,Camila Giorgi,Rebecca Peterson,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Monterrey,B,2023-02-27,F,Donna Vekić,Caroline Garcia,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Austin,B,2023-02-27,F,Marta Kostyuk,Varvara Gracheva,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Indian Wells,M,2023-03-06,F,Elena Rybakina,Aryna Sabalenka,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Indian Wells,M,2023-03-06,SF,,Iga Świątek,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Indian Wells,M,2023-03-06,SF,,Maria Sakkari,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Miami,M,2023-03-20,F,Petra Kvitová,Elena Rybakina,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Miami,M,2023-03-20,SF,,Jessica Pegula,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Miami,M,2023-03-20,SF,,Sorana Cîrstea,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Charleston,A,2023-04-03,F,Ons Jabeur,Belinda Bencic,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Bogotá,B,2023-04-03,F,Tatjana Maria,Peyton Stearns,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Stuttgart,A,2023-04-17,F,Iga Świątek,Aryna Sabalenka,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Madrid,M,2023-04-24,F,Aryna Sabalenka,Iga Świątek,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Madrid,M,2023-04-24,SF,,Veronika Kudermetova,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Madrid,M,2023-04-24,SF,,Maria Sakkari,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Rome,M,2023-05-08,F,Elena Rybakina,Anhelina Kalinina,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Rome,M,2023-05-08,SF,,Jeļena Ostapenko,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Rome,M,2023-05-08,SF,,Veronika Kudermetova,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Strasbourg,B,2023-05-22,F,Elina Svitolina,Anna Blinkova,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Rabat,B,2023-05-22,F,Lucia Bronzetti,Julia Grabher,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,French Open,G,2023-05-29,F,Iga Świątek,Karolína Muchová,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,French Open,G,2023-05-29,SF,,Beatriz Haddad Maia,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,French Open,G,2023-05-29,SF,,Aryna Sabalenka,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,French Open,G,2023-05-29,QF,,Coco Gauff,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,French Open,G,2023-05-29,QF,,Ons Jabeur,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,French Open,G,2023-05-29,QF,,Anastasia Pavlyuchenkova,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,French Open,G,2023-05-29,QF,,Elina Svitolina,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Rosmalen,B,2023-06-12,F,Ekaterina Alexandrova,Veronika Kudermetova,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Nottingham,B,2023-06-12,F,Katie Boulter,Jodie Burrage,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Berlin,A,2023-06-19,F,Petra Kvitová,Donna Vekić,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Birmingham,B,2023-06-19,F,Jeļena Ostapenko,Barbora Krejčíková,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Eastbourne,A,2023-06-26,F,Madison Keys,Daria Kasatkina,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Bad Homburg,B,2023-06-26,F,Kateřina Siniaková,Lucia Bronzetti,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Wimbledon,G,2023-07-03,F,Markéta Vondroušová,Ons Jabeur,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Wimbledon,G,2023-07-03,SF,,Elina Svitolina,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Wimbledon,G,2023-07-03,SF,,Aryna Sabalenka,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Wimbledon,G,2023-07-03,QF,,Iga Świątek,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Wimbledon,G,2023-07-03,QF,,Jessica Pegula,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Wimbledon,G,2023-07-03,QF,,Elena Rybakina,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Wimbledon,G,2023-07-03,QF,,Madison Keys,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Budapest,B,2023-07-17,F,Maria Timofeeva,Kateryna Baindl,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Palermo,B,2023-07-17,F,Zheng Qinwen,Jasmine Paolini,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Hamburg,B,2023-07-24,F,Arantxa Rus,Noma Noha Akugue,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Warsaw,B,2023-07-24,F,Iga Świątek,Laura Siegemund,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Lausanne,B,2023-07-24,F,Elisabetta Cocciaretto,Clara Burel,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Washington,A,2023-07-31,F,Coco Gauff,Maria Sakkari,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Prague,B,2023-07-31,F,Nao Hibino,Linda Nosková,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Montreal,M,2023-08-07,F,Jessica Pegula,Liudmila Samsonova,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Montreal,M,2023-08-07,SF,,Iga Świątek,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Montreal,M,2023-08-07,SF,,Elena Rybakina,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Cincinnati,M,2023-08-14,F,Coco Gauff,Karolína Muchová,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Cincinnati,M,2023-08-14,SF,,Iga Świątek,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Cincinnati,M,2023-08-14,SF,,Aryna Sabalenka,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Cleveland,B,2023-08-21,F,Sara Sorribes Tormo,Ekaterina Alexandrova,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,US Open,G,2023-08-28,F,Coco Gauff,Aryna Sabalenka,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,US Open,G,2023-08-28,SF,,Karolína Muchová,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,US Open,G,2023-08-28,SF,,Madison Keys,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,US Open,G,2023-08-28,QF,,Jeļena Ostapenko,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,US Open,G,2023-08-28,QF,,Sorana Cîrstea,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,US Open,G,2023-08-28,QF,,Markéta Vondroušová,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,US Open,G,2023-08-28,QF,,Zheng Qinwen,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,San Diego,A,2023-09-11,F,Barbora Krejčíková,Sofia Kenin,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Osaka,B,2023-09-11,F,Ashlyn Krueger,Zhu Lin,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Guadalajara,M,2023-09-18,F,Maria Sakkari,Caroline Dolehide,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Guadalajara,M,2023-09-18,SF,,Sofia Kenin,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Guadalajara,M,2023-09-18,SF,,Caroline Garcia,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Guangzhou,B,2023-09-18,F,Wang Xiyu,Magda Linette,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Tokyo,A,2023-09-25,F,Veronika Kudermetova,Jessica Pegula,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Ningbo,B,2023-09-25,F,Ons Jabeur,Diana Shnaider,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Beijing,M,2023-10-02,F,Iga Świątek,Liudmila Samsonova,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Beijing,M,2023-10-02,SF,,Elena Rybakina,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Beijing,M,2023-10-02,SF,,Coco Gauff,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Zhengzhou,A,2023-10-09,F,Zheng Qinwen,Barbora Krejčíková,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Hong Kong,B,2023-10-09,F,Leylah Fernandez,Kateřina Siniaková,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Seoul,B,2023-10-09,F,Jessica Pegula,Yuan Yue,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Nanchang,B,2023-10-16,F,Kateřina Siniaková,Marie Bouzková,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Cluj-Napoca,B,2023-10-16,F,Tamara Korpatsch,Elena-Gabriela Ruse,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,Monastir,B,2023-10-16,F,Elise Mertens,Jasmine Paolini,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,WTA Elite Trophy,B,2023-10-23,F,Beatriz Haddad Maia,Zheng Qinwen,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,WTA Finals,F,2023-10-30,F,Iga Świątek,Jessica Pegula,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,WTA Finals,F,2023-10-30,SF,,Coco Gauff,,,https://en.wikipedia.org/wiki/2023_WTA_Tour
+2023,WTA Finals,F,2023-10-30,SF,,Aryna Sabalenka,,,https://en.wikipedia.org/wiki/2023_WTA_Tour

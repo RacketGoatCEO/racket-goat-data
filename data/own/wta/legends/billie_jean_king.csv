@@ -1,0 +1,12 @@
+year,event,tier,date,round,winner,loser,winner_seed,loser_seed,source
+1962,Wimbledon,G,1962-06-01,QF,,Billie Jean King,,,https://en.wikipedia.org/wiki/Billie_Jean_King
+1963,Wimbledon,G,1963-06-01,F,Margaret Court,Billie Jean King,,,https://en.wikipedia.org/wiki/Billie_Jean_King
+1964,Wimbledon,G,1964-06-01,SF,Margaret Court,Billie Jean King,,,https://en.wikipedia.org/wiki/Billie_Jean_King
+1964,US Open,G,1964-08-01,QF,Nancy Richey,Billie Jean King,5,3,https://en.wikipedia.org/wiki/Billie_Jean_King
+1965,Australian Open,G,1965-01-01,SF,Margaret Court,Billie Jean King,,,https://en.wikipedia.org/wiki/Billie_Jean_King
+1965,Wimbledon,G,1965-06-01,SF,Maria Bueno,Billie Jean King,,,https://en.wikipedia.org/wiki/Billie_Jean_King
+1965,US Open,G,1965-08-01,F,Margaret Court,Billie Jean King,,,https://en.wikipedia.org/wiki/Billie_Jean_King
+1966,Wimbledon,G,1966-06-01,F,Billie Jean King,Maria Bueno,,,https://en.wikipedia.org/wiki/Billie_Jean_King
+1967,French Open,G,1967-05-01,QF,Annette Van Zyl,Billie Jean King,,,https://en.wikipedia.org/wiki/Billie_Jean_King
+1967,Wimbledon,G,1967-06-01,F,Billie Jean King,Ann Jones,,,https://en.wikipedia.org/wiki/Billie_Jean_King
+1967,US Open,G,1967-08-01,F,Billie Jean King,Ann Jones,,,https://en.wikipedia.org/wiki/Billie_Jean_King

@@ -1,0 +1,29 @@
+year,event,tier,date,round,winner,loser,winner_seed,loser_seed,source
+1968,Australian Open,G,1968-01-19,F,Billie Jean King,Margaret Court,1,7,https://en.wikipedia.org/wiki/1968_Australian_Championships_%E2%80%93_Women%27s_singles
+1968,Australian Open,G,1968-01-19,SF,Margaret Court,Lesley Turner Bowrey,7,1,https://en.wikipedia.org/wiki/1968_Australian_Championships_%E2%80%93_Women%27s_singles
+1968,Australian Open,G,1968-01-19,SF,Billie Jean King,Judy Tegart-Dalton,1,3,https://en.wikipedia.org/wiki/1968_Australian_Championships_%E2%80%93_Women%27s_singles
+1968,Australian Open,G,1968-01-19,QF,Lesley Turner Bowrey,Kathleen Harter,1,5,https://en.wikipedia.org/wiki/1968_Australian_Championships_%E2%80%93_Women%27s_singles
+1968,Australian Open,G,1968-01-19,QF,Margaret Court,Rosie Casals,7,3,https://en.wikipedia.org/wiki/1968_Australian_Championships_%E2%80%93_Women%27s_singles
+1968,Australian Open,G,1968-01-19,QF,Judy Tegart-Dalton,Karen Krantzcke,3,9,https://en.wikipedia.org/wiki/1968_Australian_Championships_%E2%80%93_Women%27s_singles
+1968,Australian Open,G,1968-01-19,QF,Billie Jean King,Astrid Suurbeek,1,,https://en.wikipedia.org/wiki/1968_Australian_Championships_%E2%80%93_Women%27s_singles
+1968,French Open,G,1968-05-27,F,Nancy Richey,Ann Haydon-Jones,5,2,https://en.wikipedia.org/wiki/1968_French_Open_%E2%80%93_Women%27s_singles
+1968,French Open,G,1968-05-27,SF,Ann Haydon-Jones,Annette du Plooy,2,11,https://en.wikipedia.org/wiki/1968_French_Open_%E2%80%93_Women%27s_singles
+1968,French Open,G,1968-05-27,SF,Nancy Richey,Billie Jean King,5,1,https://en.wikipedia.org/wiki/1968_French_Open_%E2%80%93_Women%27s_singles
+1968,French Open,G,1968-05-27,QF,Ann Haydon-Jones,Vlasta Vopičková,2,7,https://en.wikipedia.org/wiki/1968_French_Open_%E2%80%93_Women%27s_singles
+1968,French Open,G,1968-05-27,QF,Annette du Plooy,Gail Sherriff,11,14,https://en.wikipedia.org/wiki/1968_French_Open_%E2%80%93_Women%27s_singles
+1968,French Open,G,1968-05-27,QF,Nancy Richey,Elena Subirats,5,13,https://en.wikipedia.org/wiki/1968_French_Open_%E2%80%93_Women%27s_singles
+1968,French Open,G,1968-05-27,QF,Billie Jean King,Maria Bueno,1,8,https://en.wikipedia.org/wiki/1968_French_Open_%E2%80%93_Women%27s_singles
+1968,Wimbledon,G,1968-06-24,F,Billie Jean King,Judy Tegart-Dalton,1,7,https://en.wikipedia.org/wiki/1968_Wimbledon_Championships_%E2%80%93_Women%27s_singles
+1968,Wimbledon,G,1968-06-24,SF,Billie Jean King,Ann Haydon-Jones,1,4,https://en.wikipedia.org/wiki/1968_Wimbledon_Championships_%E2%80%93_Women%27s_singles
+1968,Wimbledon,G,1968-06-24,SF,Judy Tegart-Dalton,Nancy Richey,7,3,https://en.wikipedia.org/wiki/1968_Wimbledon_Championships_%E2%80%93_Women%27s_singles
+1968,Wimbledon,G,1968-06-24,QF,Billie Jean King,Lesley Turner Bowrey,1,8,https://en.wikipedia.org/wiki/1968_Wimbledon_Championships_%E2%80%93_Women%27s_singles
+1968,Wimbledon,G,1968-06-24,QF,Ann Haydon-Jones,Françoise Dürr,4,,https://en.wikipedia.org/wiki/1968_Wimbledon_Championships_%E2%80%93_Women%27s_singles
+1968,Wimbledon,G,1968-06-24,QF,Nancy Richey,Maria Bueno,3,6,https://en.wikipedia.org/wiki/1968_Wimbledon_Championships_%E2%80%93_Women%27s_singles
+1968,Wimbledon,G,1968-06-24,QF,Judy Tegart-Dalton,Margaret Court,7,2,https://en.wikipedia.org/wiki/1968_Wimbledon_Championships_%E2%80%93_Women%27s_singles
+1968,US Open,G,1968-08-29,F,Virginia Wade,Billie Jean King,6,1,https://en.wikipedia.org/wiki/1968_US_Open_%E2%80%93_Women%27s_singles
+1968,US Open,G,1968-08-29,SF,Billie Jean King,Maria Bueno,1,5,https://en.wikipedia.org/wiki/1968_US_Open_%E2%80%93_Women%27s_singles
+1968,US Open,G,1968-08-29,SF,Virginia Wade,Ann Haydon-Jones,6,2,https://en.wikipedia.org/wiki/1968_US_Open_%E2%80%93_Women%27s_singles
+1968,US Open,G,1968-08-29,QF,Billie Jean King,Maryna Godwin,1,,https://en.wikipedia.org/wiki/1968_US_Open_%E2%80%93_Women%27s_singles
+1968,US Open,G,1968-08-29,QF,Maria Bueno,Margaret Court,5,4,https://en.wikipedia.org/wiki/1968_US_Open_%E2%80%93_Women%27s_singles
+1968,US Open,G,1968-08-29,QF,Virginia Wade,Judy Tegart-Dalton,6,3,https://en.wikipedia.org/wiki/1968_US_Open_%E2%80%93_Women%27s_singles
+1968,US Open,G,1968-08-29,QF,Ann Haydon-Jones,Peaches Bartkowicz,2,,https://en.wikipedia.org/wiki/1968_US_Open_%E2%80%93_Women%27s_singles
