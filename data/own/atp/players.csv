@@ -1,318 +1,574 @@
-name,country,birth_date
-Novak Djokovic,SRB,1987-05-22
-Roger Federer,SUI,1981-08-08
-Rafael Nadal,ESP,1986-06-03
-Ivan Lendl,TCH,1960-03-07
-Pete Sampras,USA,1971-08-12
-Ken Rosewall,AUS,1934-11-02
-Jimmy Connors,USA,1952-09-02
-Andre Agassi,USA,1970-04-29
-Rod Laver,AUS,1938-08-09
-John McEnroe,USA,1959-02-16
-Boris Becker,GER,1967-11-22
-Björn Borg,SWE,1956-06-06
-Andy Murray,GBR,1987-05-15
-Stefan Edberg,SWE,1966-01-19
-Bill Tilden,USA,1893-02-10
-Pancho Gonzales,USA,1928-05-09
-Carlos Alcaraz,ESP,2003-05-05
-Mats Wilander,SWE,1964-08-22
-Jannik Sinner,ITA,2001-08-16
-Guillermo Vilas,ARG,1952-08-17
-Alexander Zverev,GER,1997-04-20
-John Newcombe,AUS,1944-05-23
-Ilie Năstase,ROU,1946-07-19
-Lleyton Hewitt,AUS,1981-02-24
-Don Budge,USA,1915-06-13
-Andy Roddick,USA,1982-08-30
-Jim Courier,USA,1970-08-17
-Roy Emerson,AUS,1936-11-03
-Daniil Medvedev,RUS,1996-02-11
-Fred Perry,GBR,1909-05-18
-Michael Chang,USA,1972-02-22
-William Renshaw,GBR,1861-01-03
-Yevgeny Kafelnikov,RUS,1974-02-18
-Thomas Muster,AUT,1967-10-02
-Gustavo Kuerten,BRA,1976-09-10
-Jack Kramer,USA,1921-08-01
-Arthur Ashe,USA,1943-07-10
-David Ferrer,ESP,1982-04-02
-Stan Smith,USA,1946-12-14
-Frank Sedgman,AUS,1927-10-29
-Pancho Segura,ECU,1921-06-20
-Ellsworth Vines,USA,1911-09-28
-Goran Ivanišević,CRO,1971-09-13
-Henri Cochet,FRA,1901-12-14
-Bobby Riggs,USA,1918-02-25
-William Larned,USA,1872-12-30
-Lew Hoad,AUS,1934-11-23
-Juan Martín del Potro,ARG,1988-09-23
-Manuel Orantes,ESP,1949-02-06
-Stan Wawrinka,SUI,1985-03-28
-Tony Trabert,USA,1930-08-16
-Marat Safin,RUS,1980-01-27
-Juan Carlos Ferrero,ESP,1980-02-12
-Laurence Doherty,GBR,1875-10-08
-Carlos Moyá,ESP,1976-08-27
-Vitas Gerulaitis,USA,1954-07-26
-Tom Okker,NED,1944-02-22
-René Lacoste,FRA,1904-07-02
-Stefanos Tsitsipas,GRE,1998-08-12
-Michael Stich,GER,1968-10-18
-Tomáš Berdych,CZE,1985-09-17
-Dominic Thiem,AUT,1993-09-03
-Patrick Rafter,AUS,1972-12-28
-Anthony Wilding,NZL,1883-10-31
-Tony Roche,AUS,1945-05-17
-Marcelo Ríos,CHI,1975-12-26
-Jo-Wilfried Tsonga,FRA,1985-04-17
-Nikolay Davydenko,RUS,1981-06-02
-Marin Čilić,CRO,1988-09-28
-Yannick Noah,FRA,1960-05-18
-Sergi Bruguera,ESP,1971-01-16
-Andrey Rublev,RUS,1997-10-20
-Kei Nishikori,JPN,1989-12-29
-Àlex Corretja,ESP,1974-04-11
-Jan Kodeš,TCH,1946-03-01
-Richard Krajicek,NED,1971-12-06
-David Nalbandian,ARG,1982-01-01
-Eddie Dibbs,USA,1951-02-23
-Tommy Haas,GER,1978-04-03
-Milos Raonic,CAN,1990-12-27
-Miloslav Mečíř,TCH,1964-05-19
-Andrés Gómez,ECU,1960-02-27
-Fred Stolle,AUS,1938-10-08
-Grigor Dimitrov,BUL,1991-05-16
-Norman Brookes,AUS,1877-11-14
-Tim Henman,GBR,1974-09-06
-Andrés Gimeno,ESP,1937-08-03
-Harold Solomon,USA,1952-09-17
-Thomas Enqvist,SWE,1974-03-13
-Petr Korda,CZE,1968-01-23
-Roscoe Tanner,USA,1951-10-15
-Taylor Fritz,USA,1997-10-28
-Hans Nüsslein,GER,1910
-Jaroslav Drobný,EGY,1921-10-12
-Gaël Monfils,FRA,1986-09-01
-Johan Kriek,USA,1958-04-05
-John Isner,USA,1985-04-26
-Todd Martin,USA,1970-07-08
-Albert Costa,ESP,1975-06-25
-Ashley Cooper,AUS,1936-09-15
-Brad Gilbert,USA,1961-08-09
-Ernest Renshaw,GBR,1861-01-03
-Frank Parker,USA,1916
-Gerald Patterson,AUS,1895
-John Bromwich,AUS,1918-11-14
-Joshua Pim,IRL,1869
-Maurice McLoughlin,USA,1890-01-07
-Neale Fraser,AUS,1933-10-03
-Raúl Ramírez,MEX,1953-06-20
-Wayne Ferreira,RSA,1971-09-15
-Andrei Medvedev,UKR,1974
-Guillermo Coria,ARG,1982-01-13
-Manuel Santana,ESP,1938-05-10
-Brian Gottfried,USA,1952-01-27
-Cliff Richey,USA,1946-12-31
-Fernando González,CHI,1980-07-29
-José Luis Clerc,ARG,1958-08-16
-Richard Gasquet,FRA,1986-06-18
-Gottfried von Cramm,GER,1909-07-07
-Robin Söderling,SWE,1984-08-14
-Tim Mayotte,USA,1960-08-03
-Henri Leconte,FRA,1963-07-04
-Adriano Panatta,ITA,1950-07-09
-Félix Auger-Aliassime,CAN,2000-08-08
-Greg Rusedski,GBR,1973-09-06
-Ivan Ljubičić,CRO,1979-03-19
-Pat Cash,AUS,1965-05-27
-Alex de Minaur,AUS,1999-02-17
-Cédric Pioline,FRA,1969-06-15
-José Higueras,ESP,1953-03-01
-Ben Shelton,USA,2002-10-09
-Guy Forget,FRA,1965-01-04
-Mark Philippoussis,AUS,1976-11-07
-Sébastien Grosjean,FRA,1978-05-29
-Tommy Robredo,ESP,1982-05-01
-Emilio Sánchez,ESP,1965-05-29
-Mal Anderson,AUS,1935-03-03
-Alex Olmedo,USA,1936-03-24
-Karen Khachanov,RUS,1996-05-21
-Magnus Norman,SWE,1976-05-30
-Marc Rosset,SUI,1970-11-07
-Nicola Pietrangeli,ITA,1933-09-11
-Adrian Quist,AUS,1913-01-23
-Vic Seixas,USA,1923-08-30
-Gastón Gaudio,ARG,1978-12-09
-Gilles Simon,FRA,1984-12-27
-Matteo Berrettini,ITA,1996-04-12
-Wojciech Fibak,POL,1952-08-30
-Aaron Krickstein,USA,1967-08-02
-Anders Järryd,SWE,1961-07-13
-Jonas Björkman,SWE,1972-03-23
-Mikhail Youzhny,RUS,1982-06-25
-Alberto Berasategui,ESP,1973-06-28
-Alex Metreveli,URS,1944-11-02
-Andrei Chesnokov,RUS,1966-02-02
-Clark Graebner,USA,1943-11-04
-David Goffin,BEL,1990-12-07
-Thomas Johansson,SWE,1975-03-24
-Nick Kyrgios,AUS,1995-04-27
-Nicolas Kiefer,GER,1977-07-05
-Nicolás Almagro,ESP,1985-08-21
-Pablo Carreño Busta,ESP,1991-07-12
-Eliot Teltscher,USA,1959-03-15
-Frances Tiafoe,USA,1998-01-20
-Holger Rune,DEN,2003-04-29
-Joakim Nyström,SWE,1963-02-20
-Kevin Curren,USA,1958-03-02
-Željko Franulović,YUG,1947-06-13
-Feliciano López,ESP,1981-09-20
-Fernando Verdasco,ESP,1983-11-15
-Gene Mayer,USA,1956-05-11
-Guillermo Cañas,ARG,1977-11-25
-Magnus Gustafsson,SWE,1967-01-03
-Mardy Fish,USA,1981-12-09
-Beals Wright,USA,1879-12-19
-Budge Patty,USA,1924-02-11
-Frederick Hovey,USA,1868
-Karel Nováček,CZE,1965-03-30
-Arthur Fils,FRA,2004-06-12
-Flavio Cobolli,ITA,2002-05-06
-Tommy Paul,USA,1997-05-17
-Jiří Lehečka,CZE,2001-11-08
-Jakub Menšík,CZE,2005-09-01
-Alejandro Davidovich Fokina,ESP,1999-06-05
-Brandon Nakashima,USA,2001-08-03
-Francisco Cerúndolo,ARG,1998-08-13
-Learner Tien,USA,2005-12-02
-Alexander Bublik,KAZ,1997-06-17
-Lorenzo Musetti,ITA,2002-03-03
-Alexander Blockx,BEL,2005-04-08
-Tomás Martín Etcheverry,ARG,1999-07-18
-Ugo Humbert,FRA,1998-06-26
-Tallon Griekspoor,NED,1996-07-02
-Jan-Lennard Struff,GER,1990-04-25
-Sebastián Báez,ARG,2000-12-28
-Matteo Arnaldi,ITA,2001-02-22
-Yannick Hanfmann,GER,1991-11-13
-Nikoloz Basilashvili,GEO,1992-02-23
-Dino Prižmić,CRO,2005-08-05
-Toby Samuel,GBR,2002-09-06
-Jacob Fearnley,GBR,2001-07-15
-Damir Džumhur,BIH,1992-05-20
-Benjamin Bonzi,FRA,1996-06-09
-Yunchaokete Bu,CHN,2002-01-19
-Jenson Brooksby,USA,2000-10-26
-Marcos Giron,USA,1993-07-24
-Michael Zheng,USA,2004-01-27
-Sebastian Korda,USA,2000-07-05
-Martin Damm,USA,2003-09-30
-Lloyd Harris,RSA,1997-02-24
-Jesper de Jong,NED,2000-05-31
-Hugo Dellien,BOL,1993-06-16
-Nishesh Basavareddy,USA,2005-05-02
-Corentin Moutet,FRA,1999-04-19
-Lorenzo Sonego,ITA,1995-05-11
-Hugo Gaston,FRA,2000-09-26
-Dalibor Svrčina,CZE,2002-10-02
-Christopher O'Connell,AUS,1994-06-03
-Darwin Blanch,USA,2007-09-28
-Jack Crawford,AUS,1908-03-22
-Wilfred Baddeley,GBR,1872-01-11
-Casper Ruud,NOR,1998-12-22
-Bill Johnston,USA,1894-11-02
-Jean Borotra,FRA,1898-08-13
-Reginald Doherty,GBR,1872-10-14
-Richard Sears,USA,1861-10-26
-Arthur Gore,GBR,1868-01-02
-Rafael Jódar,ESP,2006-09-17
-Luciano Darderi,ITA,2002-02-14
-Valentin Vacherot,MON,1998-11-16
-Hubert Hurkacz,POL,1997-02-11
-Alejandro Tabilo,CHI,1997-06-02
-Ignacio Buse,PER,2004-03-25
-Luca Van Assche,FRA,2004-05-11
-Arthur Fery,GBR,2002-07-12
-Alex Michelsen,USA,2004-08-25
-Botic van de Zandschulp,NED,1995-10-04
-Nuno Borges,POR,1997-02-19
-Daniel Mérida,ESP,2004-09-26
-Zizou Bergs,BEL,1999-06-03
-Quentin Halys,FRA,1996-10-26
-João Fonseca,BRA,2006-08-21
-Thiago Agustín Tirante,ARG,2001-04-10
-Arthur Géa,FRA,2005-01-02
-Mariano Navone,ARG,2001-02-27
-Denis Shapovalov,CAN,1999-04-15
-Cameron Norrie,GBR,1995-08-23
-Juan Manuel Cerúndolo,ARG,2001-11-15
-Raphaël Collignon,BEL,2002-01-13
-Jaime Faria,POR,2003-08-06
-Arthur Rinderknech,FRA,1995-07-23
-Tomáš Macháč,CZE,2000-10-13
-Adrian Mannarino,FRA,1988-06-29
-Adolfo Daniel Vallejo,PAR,2004-04-28
-Mattia Bellucci,ITA,2001-06-01
-Fábián Marozsán,HUN,1999-10-08
-Miomir Kecmanović,SRB,1999-08-31
-Rinky Hijikata,AUS,2001-02-23
-Camilo Ugo Carabelli,ARG,1999-06-17
-Ethan Quinn,USA,2004-03-12
-Vít Kopřiva,CZE,1997-06-15
-Facundo Díaz Acosta,ARG,2000-12-15
-Jaume Munar,ESP,1997-05-05
-Martín Landaluce,ESP,2006-01-08
-Daniel Altmaier,GER,1998-09-12
-Alex Molčan,SVK,1997-12-01
-Roman Safiullin,RUS,1997-08-07
-Térence Atmane,FRA,2002-01-09
-Zachary Svajda,USA,2002-11-29
-Hamad Medjedovic,SRB,2003-07-18
-Román Andrés Burruchaga,ARG,2002-01-23
-Titouan Droguet,FRA,2001-06-15
-Kamil Majchrzak,POL,1996-01-13
-James Duckworth,AUS,1992-01-21
-Aleksandar Kovacevic,USA,1998-08-29
-Coleman Wong,HKG,2004-06-06
-Kyrian Jacquet,FRA,2001-05-11
-Thiago Seyboth Wild,BRA,2000-03-10
-Marco Trungelliti,ARG,1990-01-31
-Otto Virtanen,FIN,2001-06-21
-Zsombor Piros,HUN,1999-10-13
-Adam Walton,AUS,1999-04-17
-Aleksandr Shevchenko,KAZ,2000-11-29
-Wu Yibing,CHN,1999-10-14
-Clément Chidekh,FRA,2001-06-13
-Jan Choinski,GBR,1996-06-10
-Henrique Rocha,POR,2004-04-06
-Dane Sweeny,AUS,2001-02-12
-Jurij Rodionov,AUT,1999-05-16
-Pedro Martínez,ESP,1997-04-26
-Valentin Royer,FRA,2001-05-29
-Sebastian Ofner,AUT,1996-05-12
-Emilio Nava,USA,2001-12-02
-Borna Gojo,CRO,1998-02-27
-Francesco Passaro,ITA,2001-01-07
-Sho Shimabukuro,JPN,1997-07-30
-Laslo Djere,SRB,1995-06-02
-Alexei Popyrin,AUS,1999-08-05
-Nicolás Mejía,COL,2000-02-11
-Tristan Schoolkate,AUS,2001-02-26
-Shintaro Mochizuki,JPN,2003-06-02
-Max Alcalá Gurri,ESP,2002-09-11
-Stefanos Sakellaridis,GRE,2004-09-13
-Moïse Kouamé,FRA,2009-03-06
-Gustavo Heide,BRA,2002-02-28
-Francisco Comesaña,ARG,2000-10-06
-Rei Sakamoto,JPN,2006-06-24
-Soonwoo Kwon,KOR,1997-12-02
-Aleksandar Vukic,AUS,1996-04-06
-Federico Cina,ITA,2007-03-30
-Giovanni Mpetshi Perricard,FRA,2003-07-08
-Matej Dodig,CRO,2005-07-19
-Andrea Pellegrino,ITA,1997-03-23
-Pablo Llamas Ruiz,ESP,2002-10-13
-Jérôme Kym,SUI,2003-02-12
-Márton Fucsovics,HUN,1992-02-08
-Vilius Gaubas,LTU,2004-12-29
+name,country,birth_date,source
+Novak Djokovic,SRB,1987-05-22,wikipedia
+Roger Federer,SUI,1981-08-08,wikipedia
+Rafael Nadal,ESP,1986-06-03,wikipedia
+Ivan Lendl,TCH,1960-03-07,wikipedia
+Pete Sampras,USA,1971-08-12,wikipedia
+Ken Rosewall,AUS,1934-11-02,wikipedia
+Jimmy Connors,USA,1952-09-02,wikipedia
+Andre Agassi,USA,1970-04-29,wikipedia
+Rod Laver,AUS,1938-08-09,wikipedia
+John McEnroe,USA,1959-02-16,wikipedia
+Boris Becker,GER,1967-11-22,wikipedia
+Björn Borg,SWE,1956-06-06,wikipedia
+Andy Murray,GBR,1987-05-15,wikipedia
+Stefan Edberg,SWE,1966-01-19,wikipedia
+Bill Tilden,USA,1893-02-10,wikipedia
+Pancho Gonzales,USA,1928-05-09,wikipedia
+Carlos Alcaraz,ESP,2003-05-05,wikipedia
+Mats Wilander,SWE,1964-08-22,wikipedia
+Jannik Sinner,ITA,2001-08-16,wikipedia
+Guillermo Vilas,ARG,1952-08-17,wikipedia
+Alexander Zverev,GER,1997-04-20,wikipedia
+John Newcombe,AUS,1944-05-23,wikipedia
+Ilie Năstase,ROU,1946-07-19,wikipedia
+Lleyton Hewitt,AUS,1981-02-24,wikipedia
+Don Budge,USA,1915-06-13,wikipedia
+Andy Roddick,USA,1982-08-30,wikipedia
+Jim Courier,USA,1970-08-17,wikipedia
+Roy Emerson,AUS,1936-11-03,wikipedia
+Daniil Medvedev,RUS,1996-02-11,wikipedia
+Fred Perry,GBR,1909-05-18,wikipedia
+Michael Chang,USA,1972-02-22,wikipedia
+William Renshaw,GBR,1861-01-03,wikipedia
+Yevgeny Kafelnikov,RUS,1974-02-18,wikipedia
+Thomas Muster,AUT,1967-10-02,wikipedia
+Gustavo Kuerten,BRA,1976-09-10,wikipedia
+Jack Kramer,USA,1921-08-01,wikipedia
+Arthur Ashe,USA,1943-07-10,wikipedia
+David Ferrer,ESP,1982-04-02,wikipedia
+Stan Smith,USA,1946-12-14,wikipedia
+Frank Sedgman,AUS,1927-10-29,wikipedia
+Pancho Segura,ECU,1921-06-20,wikipedia
+Ellsworth Vines,USA,1911-09-28,wikipedia
+Goran Ivanišević,CRO,1971-09-13,wikipedia
+Henri Cochet,FRA,1901-12-14,wikipedia
+Bobby Riggs,USA,1918-02-25,wikipedia
+William Larned,USA,1872-12-30,wikipedia
+Lew Hoad,AUS,1934-11-23,wikipedia
+Juan Martín del Potro,ARG,1988-09-23,wikipedia
+Manuel Orantes,ESP,1949-02-06,wikipedia
+Stan Wawrinka,SUI,1985-03-28,wikipedia
+Tony Trabert,USA,1930-08-16,wikipedia
+Marat Safin,RUS,1980-01-27,wikipedia
+Juan Carlos Ferrero,ESP,1980-02-12,wikipedia
+Laurence Doherty,GBR,1875-10-08,wikipedia
+Carlos Moyá,ESP,1976-08-27,wikipedia
+Vitas Gerulaitis,USA,1954-07-26,wikipedia
+Tom Okker,NED,1944-02-22,wikipedia
+René Lacoste,FRA,1904-07-02,wikipedia
+Stefanos Tsitsipas,GRE,1998-08-12,wikipedia
+Michael Stich,GER,1968-10-18,wikipedia
+Tomáš Berdych,CZE,1985-09-17,wikipedia
+Dominic Thiem,AUT,1993-09-03,wikipedia
+Patrick Rafter,AUS,1972-12-28,wikipedia
+Anthony Wilding,NZL,1883-10-31,wikipedia
+Tony Roche,AUS,1945-05-17,wikipedia
+Marcelo Ríos,CHI,1975-12-26,wikipedia
+Jo-Wilfried Tsonga,FRA,1985-04-17,wikipedia
+Nikolay Davydenko,RUS,1981-06-02,wikipedia
+Marin Čilić,CRO,1988-09-28,wikipedia
+Yannick Noah,FRA,1960-05-18,wikipedia
+Sergi Bruguera,ESP,1971-01-16,wikipedia
+Andrey Rublev,RUS,1997-10-20,wikipedia
+Kei Nishikori,JPN,1989-12-29,wikipedia
+Àlex Corretja,ESP,1974-04-11,wikipedia
+Jan Kodeš,TCH,1946-03-01,wikipedia
+Richard Krajicek,NED,1971-12-06,wikipedia
+David Nalbandian,ARG,1982-01-01,wikipedia
+Eddie Dibbs,USA,1951-02-23,wikipedia
+Tommy Haas,GER,1978-04-03,wikipedia
+Milos Raonic,CAN,1990-12-27,wikipedia
+Miloslav Mečíř,TCH,1964-05-19,wikipedia
+Andrés Gómez,ECU,1960-02-27,wikipedia
+Fred Stolle,AUS,1938-10-08,wikipedia
+Grigor Dimitrov,BUL,1991-05-16,wikipedia
+Norman Brookes,AUS,1877-11-14,wikipedia
+Tim Henman,GBR,1974-09-06,wikipedia
+Andrés Gimeno,ESP,1937-08-03,wikipedia
+Harold Solomon,USA,1952-09-17,wikipedia
+Thomas Enqvist,SWE,1974-03-13,wikipedia
+Petr Korda,CZE,1968-01-23,wikipedia
+Roscoe Tanner,USA,1951-10-15,wikipedia
+Taylor Fritz,USA,1997-10-28,wikipedia
+Hans Nüsslein,GER,1910-03-31,wikipedia
+Jaroslav Drobný,EGY,1921-10-12,wikipedia
+Gaël Monfils,FRA,1986-09-01,wikipedia
+Johan Kriek,USA,1958-04-05,wikipedia
+John Isner,USA,1985-04-26,wikipedia
+Todd Martin,USA,1970-07-08,wikipedia
+Albert Costa,ESP,1975-06-25,wikipedia
+Ashley Cooper,AUS,1936-09-15,wikipedia
+Brad Gilbert,USA,1961-08-09,wikipedia
+Ernest Renshaw,GBR,1861-01-03,wikipedia
+Frank Parker,USA,1916-01-31,wikipedia
+Gerald Patterson,AUS,1895-12-17,wikipedia
+John Bromwich,AUS,1918-11-14,wikipedia
+Joshua Pim,GBR,1869-05-20,wikipedia
+Maurice McLoughlin,USA,1890-01-07,wikipedia
+Neale Fraser,AUS,1933-10-03,wikipedia
+Raúl Ramírez,MEX,1953-06-20,wikipedia
+Wayne Ferreira,RSA,1971-09-15,wikipedia
+Andrei Medvedev,UKR,1974-08-31,wikipedia
+Guillermo Coria,ARG,1982-01-13,wikipedia
+Manuel Santana,ESP,1938-05-10,wikipedia
+Brian Gottfried,USA,1952-01-27,wikipedia
+Cliff Richey,USA,1946-12-31,wikipedia
+Fernando González,CHI,1980-07-29,wikipedia
+José Luis Clerc,ARG,1958-08-16,wikipedia
+Richard Gasquet,FRA,1986-06-18,wikipedia
+Gottfried von Cramm,GER,1909-07-07,wikipedia
+Robin Söderling,SWE,1984-08-14,wikipedia
+Tim Mayotte,USA,1960-08-03,wikipedia
+Henri Leconte,FRA,1963-07-04,wikipedia
+Adriano Panatta,ITA,1950-07-09,wikipedia
+Félix Auger-Aliassime,CAN,2000-08-08,wikipedia
+Greg Rusedski,GBR,1973-09-06,wikipedia
+Ivan Ljubičić,CRO,1979-03-19,wikipedia
+Pat Cash,AUS,1965-05-27,wikipedia
+Alex de Minaur,AUS,1999-02-17,wikipedia
+Cédric Pioline,FRA,1969-06-15,wikipedia
+José Higueras,ESP,1953-03-01,wikipedia
+Ben Shelton,USA,2002-10-09,wikipedia
+Guy Forget,FRA,1965-01-04,wikipedia
+Mark Philippoussis,AUS,1976-11-07,wikipedia
+Sébastien Grosjean,FRA,1978-05-29,wikipedia
+Tommy Robredo,ESP,1982-05-01,wikipedia
+Emilio Sánchez,ESP,1965-05-29,wikipedia
+Mal Anderson,AUS,1935-03-03,wikipedia
+Alex Olmedo,USA,1936-03-24,wikipedia
+Karen Khachanov,RUS,1996-05-21,wikipedia
+Magnus Norman,SWE,1976-05-30,wikipedia
+Marc Rosset,SUI,1970-11-07,wikipedia
+Nicola Pietrangeli,ITA,1933-09-11,wikipedia
+Adrian Quist,AUS,1913-01-23,wikipedia
+Vic Seixas,USA,1923-08-30,wikipedia
+Gastón Gaudio,ARG,1978-12-09,wikipedia
+Gilles Simon,FRA,1984-12-27,wikipedia
+Matteo Berrettini,ITA,1996-04-12,wikipedia
+Wojciech Fibak,POL,1952-08-30,wikipedia
+Aaron Krickstein,USA,1967-08-02,wikipedia
+Anders Järryd,SWE,1961-07-13,wikipedia
+Jonas Björkman,SWE,1972-03-23,wikipedia
+Mikhail Youzhny,RUS,1982-06-25,wikipedia
+Alberto Berasategui,ESP,1973-06-28,wikipedia
+Alex Metreveli,URS,1944-11-02,wikipedia
+Andrei Chesnokov,RUS,1966-02-02,wikipedia
+Clark Graebner,USA,1943-11-04,wikipedia
+David Goffin,BEL,1990-12-07,wikipedia
+Thomas Johansson,SWE,1975-03-24,wikipedia
+Nick Kyrgios,AUS,1995-04-27,wikipedia
+Nicolas Kiefer,GER,1977-07-05,wikipedia
+Nicolás Almagro,ESP,1985-08-21,wikipedia
+Pablo Carreño Busta,ESP,1991-07-12,wikipedia
+Eliot Teltscher,USA,1959-03-15,wikipedia
+Frances Tiafoe,USA,1998-01-20,wikipedia
+Holger Rune,DEN,2003-04-29,wikipedia
+Joakim Nyström,SWE,1963-02-20,wikipedia
+Kevin Curren,USA,1958-03-02,wikipedia
+Željko Franulović,YUG,1947-06-13,wikipedia
+Feliciano López,ESP,1981-09-20,wikipedia
+Fernando Verdasco,ESP,1983-11-15,wikipedia
+Gene Mayer,USA,1956-05-11,wikipedia
+Guillermo Cañas,ARG,1977-11-25,wikipedia
+Magnus Gustafsson,SWE,1967-01-03,wikipedia
+Mardy Fish,USA,1981-12-09,wikipedia
+Beals Wright,USA,1879-12-19,wikipedia
+Budge Patty,USA,1924-02-11,wikipedia
+Frederick Hovey,USA,1868-10-07,wikipedia
+Karel Nováček,CZE,1965-03-30,wikipedia
+Arthur Fils,FRA,2004-06-12,wikipedia
+Flavio Cobolli,ITA,2002-05-06,wikipedia
+Tommy Paul,USA,1997-05-17,wikipedia
+Jiří Lehečka,CZE,2001-11-08,wikipedia
+Jakub Menšík,CZE,2005-09-01,wikipedia
+Alejandro Davidovich Fokina,ESP,1999-06-05,wikipedia
+Brandon Nakashima,USA,2001-08-03,wikipedia
+Francisco Cerúndolo,ARG,1998-08-13,wikipedia
+Learner Tien,USA,2005-12-02,wikipedia
+Alexander Bublik,KAZ,1997-06-17,wikipedia
+Lorenzo Musetti,ITA,2002-03-03,wikipedia
+Alexander Blockx,BEL,2005-04-08,wikipedia
+Tomás Martín Etcheverry,ARG,1999-07-18,wikipedia
+Ugo Humbert,FRA,1998-06-26,wikipedia
+Tallon Griekspoor,NED,1996-07-02,wikipedia
+Jan-Lennard Struff,GER,1990-04-25,wikipedia
+Sebastián Báez,ARG,2000-12-28,wikipedia
+Matteo Arnaldi,ITA,2001-02-22,wikipedia
+Yannick Hanfmann,GER,1991-11-13,wikipedia
+Nikoloz Basilashvili,GEO,1992-02-23,wikipedia
+Dino Prižmić,CRO,2005-08-05,wikipedia
+Toby Samuel,GBR,2002-09-06,wikipedia
+Jacob Fearnley,GBR,2001-07-15,wikipedia
+Damir Džumhur,BIH,1992-05-20,wikipedia
+Benjamin Bonzi,FRA,1996-06-09,wikipedia
+Yunchaokete Bu,CHN,2002-01-19,wikipedia
+Jenson Brooksby,USA,2000-10-26,wikipedia
+Marcos Giron,USA,1993-07-24,wikipedia
+Michael Zheng,USA,2004-01-27,wikipedia
+Sebastian Korda,USA,2000-07-05,wikipedia
+Martin Damm,USA,2003-09-30,wikipedia
+Lloyd Harris,RSA,1997-02-24,wikipedia
+Jesper de Jong,NED,2000-05-31,wikipedia
+Hugo Dellien,BOL,1993-06-16,wikipedia
+Nishesh Basavareddy,USA,2005-05-02,wikipedia
+Corentin Moutet,FRA,1999-04-19,wikipedia
+Lorenzo Sonego,ITA,1995-05-11,wikipedia
+Hugo Gaston,FRA,2000-09-26,wikipedia
+Dalibor Svrčina,CZE,2002-10-02,wikipedia
+Christopher O'Connell,AUS,1994-06-03,wikipedia
+Herbert Lawford,GBR,1851-05-15,wikipedia
+John Hartley,GBR,1849-01-09,wikipedia
+Karel Koželuh,TCH,1895-03-07,wikipedia
+Robert Wrenn,USA,1873-09-20,wikipedia
+Malcolm Whitman,USA,1877-03-15,wikipedia
+James Blake,USA,1979-12-28,wikipedia
+Félix Mantilla,ESP,1974-09-23,wikipedia
+Henry Slocum,USA,1862-05-28,wikipedia
+James Anderson,AUS,1894-09-17,wikipedia
+Kevin Anderson,RSA,1986-05-18,wikipedia
+Oliver Campbell,USA,1871-02-25,wikipedia
+William Clothier,USA,1881-09-27,wikipedia
+Horace Rice,AUS,1872-09-05,wikipedia
+Ken McGregor,AUS,1929-06-02,wikipedia
+Marty Riessen,USA,1941-12-04,wikipedia
+Mervyn Rose,AUS,1930-01-23,wikipedia
+R. Norris Williams,USA,1891-01-29,wikipedia
+Roberto Bautista Agut,ESP,1988-04-14,wikipedia
+Spencer Gore,GBR,1850-03-10,wikipedia
+Ted Schroeder,USA,1921-07-20,wikipedia
+Butch Buchholz,USA,1940-09-16,wikipedia
+Cliff Drysdale,RSA,1941-05-26,wikipedia
+Jiří Novák,CZE,1975-03-22,wikipedia
+Mark Edmondson,AUS,1954-06-28,wikipedia
+Fabio Fognini,ITA,1987-05-24,wikipedia
+Rainer Schüttler,GER,1976-04-25,wikipedia
+Tom Gorman,USA,1946-01-19,wikipedia
+Víctor Pecci,PAR,1955-10-15,wikipedia
+Balázs Taróczy,HUN,1954-05-09,wikipedia
+Dick Stockton,USA,1951-02-18,wikipedia
+Jaime Fillol,CHI,1946-06-03,wikipedia
+Jimmy Arias,USA,1964-08-16,wikipedia
+John Alexander,AUS,1951-07-04,wikipedia
+MaliVai Washington,USA,1969-06-20,wikipedia
+Martín Jaite,ARG,1964-10-09,wikipedia
+Radek Štěpánek,CZE,1978-11-27,wikipedia
+Roger Taylor,GBR,1941-10-14,wikipedia
+Sam Querrey,USA,1987-10-07,wikipedia
+Sjeng Schalken,NED,1976-09-08,wikipedia
+Vijay Amritraj,IND,1953-12-14,wikipedia
+Dick Savitt,USA,1927-03-04,wikipedia
+Diego Schwartzman,ARG,1992-08-16,wikipedia
+Don McNeill,USA,1918-04-30,wikipedia
+Frank Hadow,GBR,1855-01-02,wikipedia
+Marcos Baghdatis,CYP,1985-06-17,wikipedia
+Pat O'Hara Wood,AUS,1891-04-30,wikipedia
+Phil Dent,AUS,1950-02-14,wikipedia
+Robert Lindley Murray,USA,1892-11-02,wikipedia
+Rodney Heath,AUS,1884-06-15,wikipedia
+Sven Davidson,SWE,1928-07-13,wikipedia
+Willoughby Hamilton,IRL,1864-12-09,wikipedia
+Wilmer Allison,USA,1904-12-08,wikipedia
+Alberto Mancini,ARG,1969-05-20,wikipedia
+Dennis Ralston,USA,1942-07-27,wikipedia
+Dominik Hrbatý,SVK,1978-01-04,wikipedia
+Karol Kučera,SVK,1974-03-04,wikipedia
+Kent Carlsson,SWE,1968-01-03,wikipedia
+Magnus Larsson,SWE,1970-03-25,wikipedia
+Nicolás Lapentti,ECU,1976-08-13,wikipedia
+Peter McNamara,AUS,1955-07-05,wikipedia
+Bob Lutz,USA,1947-08-29,wikipedia
+Brian Teacher,USA,1954-12-23,wikipedia
+Corrado Barazzutti,ITA,1953-02-19,wikipedia
+Guillermo Pérez Roldán,ARG,1969-10-20,wikipedia
+Henrik Sundström,SWE,1964-02-29,wikipedia
+Juan Mónaco,ARG,1984-03-29,wikipedia
+Tomáš Šmíd,TCH,1956-05-20,wikipedia
+Bob Hewitt,RSA,1940-01-12,wikipedia
+Borna Ćorić,CRO,1996-11-14,wikipedia
+Jack Draper,GBR,2001-12-22,wikipedia
+Jonas Svensson,SWE,1966-10-21,wikipedia
+Juan Ignacio Chela,ARG,1979-08-30,wikipedia
+Lucas Pouille,FRA,1994-02-23,wikipedia
+Mark Cox,GBR,1943-07-05,wikipedia
+Mikael Pernfors,SWE,1963-07-16,wikipedia
+Nicolás Massú,CHI,1979-10-10,wikipedia
+Nikola Pilić,YUG,1939-08-27,wikipedia
+Ray Ruffels,AUS,1946-03-23,wikipedia
+Sandy Mayer,USA,1952-04-05,wikipedia
+Amos Mansdorf,ISR,1965-10-20,wikipedia
+Art Larsen,USA,1925-04-17,wikipedia
+Bunny Austin,GBR,1906-08-26,wikipedia
+Chuck McKinley,USA,1941-01-05,wikipedia
+Dinny Pails,AUS,1921-03-04,wikipedia
+Eric Sturgess,RSA,1920-05-10,wikipedia
+Ernie Parker,AUS,1883-11-05,wikipedia
+Frank Hunter,USA,1894-06-28,wikipedia
+Frank Riseley,GBR,1877-07-06,wikipedia
+Harold Mahony,IRL,1867-02-13,wikipedia
+Harry Hopman,AUS,1906-08-12,wikipedia
+Darwin Blanch,USA,2007-09-28,wikipedia
+Jack Crawford,AUS,1908-03-22,wikipedia
+Wilfred Baddeley,GBR,1872-01-11,wikipedia
+Casper Ruud,NOR,1998-12-22,wikipedia
+Bill Johnston,USA,1894-11-02,wikipedia
+Jean Borotra,FRA,1898-08-13,wikipedia
+Reginald Doherty,GBR,1872-10-14,wikipedia
+Richard Sears,USA,1861-10-26,wikipedia
+Arthur Gore,GBR,1868-01-02,wikipedia
+Rafael Jódar,ESP,2006-09-17,wikipedia
+Luciano Darderi,ITA,2002-02-14,wikipedia
+Valentin Vacherot,MON,1998-11-16,wikipedia
+Hubert Hurkacz,POL,1997-02-11,wikipedia
+Alejandro Tabilo,CHI,1997-06-02,wikipedia
+Ignacio Buse,PER,2004-03-25,wikipedia
+Luca Van Assche,FRA,2004-05-11,wikipedia
+Arthur Fery,GBR,2002-07-12,wikipedia
+Alex Michelsen,USA,2004-08-25,wikipedia
+Botic van de Zandschulp,NED,1995-10-04,wikipedia
+Nuno Borges,POR,1997-02-19,wikipedia
+Daniel Mérida,ESP,2004-09-26,wikipedia
+Zizou Bergs,BEL,1999-06-03,wikipedia
+Quentin Halys,FRA,1996-10-26,wikipedia
+João Fonseca,BRA,2006-08-21,wikipedia
+Thiago Agustín Tirante,ARG,2001-04-10,wikipedia
+Arthur Géa,FRA,2005-01-02,wikipedia
+Mariano Navone,ARG,2001-02-27,wikipedia
+Denis Shapovalov,CAN,1999-04-15,wikipedia
+Cameron Norrie,GBR,1995-08-23,wikipedia
+Juan Manuel Cerúndolo,ARG,2001-11-15,wikipedia
+Raphaël Collignon,BEL,2002-01-13,wikipedia
+Jaime Faria,POR,2003-08-06,wikipedia
+Arthur Rinderknech,FRA,1995-07-23,wikipedia
+Tomáš Macháč,CZE,2000-10-13,wikipedia
+Adrian Mannarino,FRA,1988-06-29,wikipedia
+Adolfo Daniel Vallejo,PAR,2004-04-28,wikipedia
+Mattia Bellucci,ITA,2001-06-01,wikipedia
+Fábián Marozsán,HUN,1999-10-08,wikipedia
+Miomir Kecmanović,SRB,1999-08-31,wikipedia
+Rinky Hijikata,AUS,2001-02-23,wikipedia
+Camilo Ugo Carabelli,ARG,1999-06-17,wikipedia
+Ethan Quinn,USA,2004-03-12,wikipedia
+Vít Kopřiva,CZE,1997-06-15,wikipedia
+Facundo Díaz Acosta,ARG,2000-12-15,wikipedia
+Jaume Munar,ESP,1997-05-05,wikipedia
+Martín Landaluce,ESP,2006-01-08,wikipedia
+Daniel Altmaier,GER,1998-09-12,wikipedia
+Alex Molčan,SVK,1997-12-01,wikipedia
+Roman Safiullin,RUS,1997-08-07,wikipedia
+Térence Atmane,FRA,2002-01-09,wikipedia
+Zachary Svajda,USA,2002-11-29,wikipedia
+Hamad Medjedovic,SRB,2003-07-18,wikipedia
+Román Andrés Burruchaga,ARG,2002-01-23,wikipedia
+Titouan Droguet,FRA,2001-06-15,wikipedia
+Kamil Majchrzak,POL,1996-01-13,wikipedia
+James Duckworth,AUS,1992-01-21,wikipedia
+Aleksandar Kovacevic,USA,1998-08-29,wikipedia
+Coleman Wong,HKG,2004-06-06,wikipedia
+Kyrian Jacquet,FRA,2001-05-11,wikipedia
+Thiago Seyboth Wild,BRA,2000-03-10,wikipedia
+Marco Trungelliti,ARG,1990-01-31,wikipedia
+Otto Virtanen,FIN,2001-06-21,wikipedia
+Zsombor Piros,HUN,1999-10-13,wikipedia
+Adam Walton,AUS,1999-04-17,wikipedia
+Aleksandr Shevchenko,KAZ,2000-11-29,wikipedia
+Wu Yibing,CHN,1999-10-14,wikipedia
+Clément Chidekh,FRA,2001-06-13,wikipedia
+Jan Choinski,GBR,1996-06-10,wikipedia
+Henrique Rocha,POR,2004-04-06,wikipedia
+Dane Sweeny,AUS,2001-02-12,wikipedia
+Jurij Rodionov,AUT,1999-05-16,wikipedia
+Pedro Martínez,ESP,1997-04-26,wikipedia
+Valentin Royer,FRA,2001-05-29,wikipedia
+Sebastian Ofner,AUT,1996-05-12,wikipedia
+Emilio Nava,USA,2001-12-02,wikipedia
+Borna Gojo,CRO,1998-02-27,wikipedia
+Francesco Passaro,ITA,2001-01-07,wikipedia
+Sho Shimabukuro,JPN,1997-07-30,wikipedia
+Laslo Djere,SRB,1995-06-02,wikipedia
+Alexei Popyrin,AUS,1999-08-05,wikipedia
+Nicolás Mejía,COL,2000-02-11,wikipedia
+Tristan Schoolkate,AUS,2001-02-26,wikipedia
+Shintaro Mochizuki,JPN,2003-06-02,wikipedia
+Max Alcalá Gurri,ESP,2002-09-11,wikipedia
+Stefanos Sakellaridis,GRE,2004-09-13,wikipedia
+Moïse Kouamé,FRA,2009-03-06,wikipedia
+Gustavo Heide,BRA,2002-02-28,wikipedia
+Francisco Comesaña,ARG,2000-10-06,wikipedia
+Rei Sakamoto,JPN,2006-06-24,wikipedia
+Soonwoo Kwon,KOR,1997-12-02,wikipedia
+Aleksandar Vukic,AUS,1996-04-06,wikipedia
+Federico Cina,ITA,2007-03-30,wikipedia
+Giovanni Mpetshi Perricard,FRA,2003-07-08,wikipedia
+Matej Dodig,CRO,2005-07-19,wikipedia
+Andrea Pellegrino,ITA,1997-03-23,wikipedia
+Pablo Llamas Ruiz,ESP,2002-10-13,wikipedia
+Jérôme Kym,SUI,2003-02-12,wikipedia
+Márton Fucsovics,HUN,1992-02-08,wikipedia
+Vilius Gaubas,LTU,2004-12-29,wikipedia
+Holcombe Ward,,1878-11-23,Néstor list (Google AI) - to verify
+John Hawkes,,1899-06-07,Néstor list (Google AI) - to verify
+Martin Mulligan,,1940-10-18,Néstor list (Google AI) - to verify
+Sidney Wood,,1911-11-01,Néstor list (Google AI) - to verify
+Andrei Pavel,,1974-01-27,Néstor list (Google AI) - to verify
+Andrew Pattison,,1949-01-30,Néstor list (Google AI) - to verify
+Arnaud Clément,,1977-12-17,Néstor list (Google AI) - to verify
+Bill Bowrey,,1943-12-25,Néstor list (Google AI) - to verify
+Carlos Costa,,1968-04-22,Néstor list (Google AI) - to verify
+Dick Crealy,,1944-09-18,Néstor list (Google AI) - to verify
+Fabrice Santoro,,1972-12-09,Néstor list (Google AI) - to verify
+Ivo Karlović,,1979-02-28,Néstor list (Google AI) - to verify
+Jaime Yzaga,,1967-10-23,Néstor list (Google AI) - to verify
+Jakob Hlasek,,1964-11-12,Néstor list (Google AI) - to verify
+Juan Aguilera,,1962-03-22,Néstor list (Google AI) - to verify
+Jürgen Melzer,,1981-05-22,Néstor list (Google AI) - to verify
+Onny Parun,,1947-04-15,Néstor list (Google AI) - to verify
+Chris Lewis,,1957-03-09,Néstor list (Google AI) - to verify
+Colin Dibley,,1944-09-19,Néstor list (Google AI) - to verify
+Ernests Gulbis,,1988-08-30,Néstor list (Google AI) - to verify
+Francisco Clavet,,1968-10-24,Néstor list (Google AI) - to verify
+Jay Berger,,1966-11-26,Néstor list (Google AI) - to verify
+Jordi Arrese,,1964-08-29,Néstor list (Google AI) - to verify
+Mario Ančić,,1984-03-30,Néstor list (Google AI) - to verify
+Nicolas Escudé,,1976-04-03,Néstor list (Google AI) - to verify
+Patrick Proisy,,1949-09-10,Néstor list (Google AI) - to verify
+Ramesh Krishnan,,1961-06-05,Néstor list (Google AI) - to verify
+Steve Denton,,1956-09-05,Néstor list (Google AI) - to verify
+Younes El Aynaoui,,1971-09-12,Néstor list (Google AI) - to verify
+Alexandr Dolgopolov,,1988-11-07,Néstor list (Google AI) - to verify
+Bill Scanlon,,1956-11-13,Néstor list (Google AI) - to verify
+David Wheaton,,1969-06-02,Néstor list (Google AI) - to verify
+Horst Skoff,,1968-08-22,Néstor list (Google AI) - to verify
+Jack Sock,,1992-09-24,Néstor list (Google AI) - to verify
+Janko Tipsarević,,1984-06-22,Néstor list (Google AI) - to verify
+Jason Stoltenberg,,1970-04-04,Néstor list (Google AI) - to verify
+Juan Gisbert Sr.,,1942-04-05,Néstor list (Google AI) - to verify
+Kim Warwick,,1952-04-08,Néstor list (Google AI) - to verify
+Max Mirnyi,,1977-07-06,Néstor list (Google AI) - to verify
+Pablo Cuevas,,1986-01-01,Néstor list (Google AI) - to verify
+Philipp Kohlschreiber,,1983-10-16,Néstor list (Google AI) - to verify
+Rafael Osuna,,1938-09-15,Néstor list (Google AI) - to verify
+Alexander Volkov,,1967-03-03,Néstor list (Google AI) - to verify
+Algernon Kingscote,,1888-12-03,Néstor list (Google AI) - to verify
+Arthur O'Hara Wood,,1890-02-26,Néstor list (Google AI) - to verify
+Aslan Karatsev,,1993-09-04,Néstor list (Google AI) - to verify
+Bill Talbert,,1918-09-04,Néstor list (Google AI) - to verify
+Bob Falkenburg,,1926-01-29,Néstor list (Google AI) - to verify
+Chris Woodruff,,1973-01-03,Néstor list (Google AI) - to verify
+Edgar Moon,,1904-12-03,Néstor list (Google AI) - to verify
+Frank Kovacs,,1919-12-04,Néstor list (Google AI) - to verify
+Frank Shields,,1909-11-18,Néstor list (Google AI) - to verify
+Fred Alexander,,1880-08-14,Néstor list (Google AI) - to verify
+Gordon Lowe,,1884-06-21,Néstor list (Google AI) - to verify
+Hank Pfister,,1953-10-09,Néstor list (Google AI) - to verify
+Harry Parker,,1873-05-06,Néstor list (Google AI) - to verify
+Heinz Günthardt,,1959-02-08,Néstor list (Google AI) - to verify
+Henner Henkel,,1915-10-09,Néstor list (Google AI) - to verify
+Herbert Flam,,1928-11-07,Néstor list (Google AI) - to verify
+Herbert Roper Barrett,,1873-11-24,Néstor list (Google AI) - to verify
+Howard Taylor,,1865-11-23,Néstor list (Google AI) - to verify
+Ion Țiriac,,1939-05-09,Néstor list (Google AI) - to verify
+James Cecil Parke,,1881-07-26,Néstor list (Google AI) - to verify
+Jan Siemerink,,1970-04-14,Néstor list (Google AI) - to verify
+Jeff Borowiak,,1949-09-25,Néstor list (Google AI) - to verify
+Joe Hunt,,1919-02-17,Néstor list (Google AI) - to verify
+John Colin Gregory,,1903-07-28,Néstor list (Google AI) - to verify
+John Doeg,,1908-12-07,Néstor list (Google AI) - to verify
+József Asbóth,,1917-09-18,Néstor list (Google AI) - to verify
+Kurt Nielsen,,1930-11-19,Néstor list (Google AI) - to verify
+Luis Ayala,,1932-09-18,Néstor list (Google AI) - to verify
+Marcel Bernard,,1914-05-18,Néstor list (Google AI) - to verify
+Mariano Puerta,,1978-09-19,Néstor list (Google AI) - to verify
+Mariano Zabaleta,,1978-02-28,Néstor list (Google AI) - to verify
+Mark Woodforde,,1965-09-23,Néstor list (Google AI) - to verify
+Martin Kližan,,1989-07-11,Néstor list (Google AI) - to verify
+Michaël Llodra,,1980-05-18,Néstor list (Google AI) - to verify
+Paolo Bertolucci,,1951-08-03,Néstor list (Google AI) - to verify
+Paradorn Srichaphan,,1979-06-14,Néstor list (Google AI) - to verify
+Rex Hartwig,,1929-09-02,Néstor list (Google AI) - to verify
+Rice Gemmell,,1896-03-04,Néstor list (Google AI) - to verify
+Richard Schlesinger,,1900-09-23,Néstor list (Google AI) - to verify
+Tim Wilkison,,1959-11-23,Néstor list (Google AI) - to verify
+Tom Brown,,1922-09-26,Néstor list (Google AI) - to verify
+Vivian McGrath,,1916-02-17,Néstor list (Google AI) - to verify
+Wallace Johnson,,1889-07-13,Néstor list (Google AI) - to verify
+Wally Masur,,1963-05-13,Néstor list (Google AI) - to verify
+Welby Van Horn,,1920-09-08,Néstor list (Google AI) - to verify
+Wilberforce Eaves,,1867-12-10,Néstor list (Google AI) - to verify
+Yvon Petra,,1916-03-08,Néstor list (Google AI) - to verify
+Albert Montañés,,1980-11-26,Néstor list (Google AI) - to verify
+Albert Ramos Viñolas,,1988-01-17,Néstor list (Google AI) - to verify
+Andrei Cherkasov,,1970-07-04,Néstor list (Google AI) - to verify
+Arnaud Boetsch,,1969-04-01,Néstor list (Google AI) - to verify
+Cristian Garín,,1996-05-30,Néstor list (Google AI) - to verify
+Dmitry Tursunov,,1982-12-12,Néstor list (Google AI) - to verify
+Frank Froehling,,1942-05-19,Néstor list (Google AI) - to verify
+Goran Prpić,,1964-05-04,Néstor list (Google AI) - to verify
+Hans Gildemeister,,1956-02-09,Néstor list (Google AI) - to verify
+Hicham Arazi,,1973-10-19,Néstor list (Google AI) - to verify
+Jan-Michael Gambill,,1977-06-03,Néstor list (Google AI) - to verify
+Javier Sánchez,,1968-02-01,Néstor list (Google AI) - to verify
+John Lloyd,,1954-08-27,Néstor list (Google AI) - to verify
+John Sadri,,1956-09-19,Néstor list (Google AI) - to verify
+Karl Meiler,,1949-04-30,Néstor list (Google AI) - to verify
+Luiz Mattar,,1963-08-18,Néstor list (Google AI) - to verify
+Peter Fleming,,1955-01-21,Néstor list (Google AI) - to verify
+Reilly Opelka,,1997-08-28,Néstor list (Google AI) - to verify
+Robby Ginepri,,1982-10-07,Néstor list (Google AI) - to verify
+Ross Case,,1951-11-01,Néstor list (Google AI) - to verify
+Scott Davis,,1962-08-27,Néstor list (Google AI) - to verify
+Slobodan Živojinović,,1963-07-23,Néstor list (Google AI) - to verify
+Thomaz Koch,,1945-05-11,Néstor list (Google AI) - to verify
+Todd Woodbridge,,1971-04-02,Néstor list (Google AI) - to verify
+Agustín Calleri,,1976-09-14,Néstor list (Google AI) - to verify
+Barry Phillips-Moore,,1938-06-09,Néstor list (Google AI) - to verify
+Bernard Tomic,,1992-10-21,Néstor list (Google AI) - to verify
+Bernd Karbacher,,1968-04-03,Néstor list (Google AI) - to verify
+Byron Black,,1969-10-06,Néstor list (Google AI) - to verify
+Carl-Uwe Steeb,,1967-09-01,Néstor list (Google AI) - to verify
+Fernando Meligeni,,1971-04-12,Néstor list (Google AI) - to verify
+Florian Mayer,,1983-10-05,Néstor list (Google AI) - to verify
+Franco Squillari,,1975-08-22,Néstor list (Google AI) - to verify
+Jacco Eltingh,,1970-08-29,Néstor list (Google AI) - to verify
+Joachim Johansson,,1982-07-01,Néstor list (Google AI) - to verify
+John Fitzgerald,,1960-12-28,Néstor list (Google AI) - to verify
+Marcel Granollers,,1986-04-12,Néstor list (Google AI) - to verify
+Marcelo Filippini,,1967-08-04,Néstor list (Google AI) - to verify
+Martin Verkerk,,1978-10-31,Néstor list (Google AI) - to verify
+Mel Purcell,,1959-07-18,Néstor list (Google AI) - to verify
+Mike Belkin,,1945-06-29,Néstor list (Google AI) - to verify
+Pablo Andújar,,1986-01-23,Néstor list (Google AI) - to verify
+Paul Haarhuis,,1966-02-19,Néstor list (Google AI) - to verify
+Paul-Henri Mathieu,,1982-01-12,Néstor list (Google AI) - to verify
+Richey Reneberg,,1965-10-05,Néstor list (Google AI) - to verify
+Taylor Dent,,1981-04-24,Néstor list (Google AI) - to verify
+Thierry Tulasne,,1963-07-12,Néstor list (Google AI) - to verify
+Vincent Spadea,,1974-07-19,Néstor list (Google AI) - to verify
+Albert Portas,,1973-11-15,Néstor list (Google AI) - to verify
+Allan Stone,,1945-10-14,Néstor list (Google AI) - to verify
+Andrea Gaudenzi,,1973-07-30,Néstor list (Google AI) - to verify
+Andreas Seppi,,1984-02-21,Néstor list (Google AI) - to verify
+Benoît Paire,,1989-05-08,Néstor list (Google AI) - to verify
+Bohdan Ulihrach,,1975-02-23,Néstor list (Google AI) - to verify
+Brian Fairlie,,1948-06-13,Néstor list (Google AI) - to verify
+Dan Evans,,1990-05-23,Néstor list (Google AI) - to verify
+Filip Dewulf,,1972-03-15,Néstor list (Google AI) - to verify
+François Jauffret,,1942-02-09,Néstor list (Google AI) - to verify
+Guillermo García López,,1983-06-04,Néstor list (Google AI) - to verify
+István Gulyás,,1931-10-14,Néstor list (Google AI) - to verify
+Jarkko Nieminen,,1981-07-23,Néstor list (Google AI) - to verify
+José Acasuso,,1982-10-20,Néstor list (Google AI) - to verify
+Ken Fletcher,,1940-06-15,Néstor list (Google AI) - to verify
+Kenneth Carlsen,,1973-04-17,Néstor list (Google AI) - to verify
+Leonardo Mayer,,1987-05-15,Néstor list (Google AI) - to verify
+Marco Cecchinato,,1992-09-30,Néstor list (Google AI) - to verify
+Nicolas Mahut,,1982-01-21,Néstor list (Google AI) - to verify
+Nicolás Jarry,,1995-10-11,Néstor list (Google AI) - to verify
+Ronald Agénor,,1964-11-13,Néstor list (Google AI) - to verify
+Slava Doseděl,,1970-08-14,Néstor list (Google AI) - to verify
+Steve Johnson,,1989-12-24,Néstor list (Google AI) - to verify
+Thomaz Bellucci,,1987-12-30,Néstor list (Google AI) - to verify
+Tim Gullikson,,1951-09-08,Néstor list (Google AI) - to verify
+Victor Amaya,,1954-07-02,Néstor list (Google AI) - to verify
+Wilhelm Bungert,,1939-04-01,Néstor list (Google AI) - to verify
+Xavier Malisse,,1980-07-19,Néstor list (Google AI) - to verify
