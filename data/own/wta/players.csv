@@ -1,306 +1,457 @@
-name,country,birth_date
-Martina Navratilova,USA,1956-10-18
-Steffi Graf,GER,1969-06-14
-Serena Williams,USA,1981-09-26
-Chris Evert,USA,1954-12-21
-Margaret Court,AUS,1942-07-16
-Monica Seles,YUG,1973-12-02
-Lindsay Davenport,USA,1976-06-08
-Martina Hingis,SUI,1980-09-30
-Venus Williams,USA,1980-06-17
-Justine Henin,BEL,1982-06-01
-Billie Jean King,USA,1943-11-22
-Maria Sharapova,RUS,1987-04-19
-Arantxa Sánchez Vicario,ESP,1971-12-18
-Helen Wills Moody,USA,1905-10-06
-Evonne Goolagong Cawley,AUS,1951-07-31
-Kim Clijsters,BEL,1983-06-08
-Aryna Sabalenka,BLR,1998-05-05
-Iga Świątek,POL,2001-05-31
-Simona Halep,ROU,1991-09-27
-Gabriela Sabatini,ARG,1970-05-16
-Caroline Wozniacki,DEN,1990-07-11
-Amélie Mauresmo,FRA,1979-07-05
-Victoria Azarenka,BLR,1989-07-31
-Conchita Martínez,ESP,1972-04-16
-Petra Kvitová,CZE,1990-03-08
-Jennifer Capriati,USA,1976-03-29
-Doris Hart,USA,1925-06-20
-Maria Bueno,BRA,1939-10-11
-Svetlana Kuznetsova,RUS,1985-06-27
-Jana Novotná,CZE,1968-10-02
-Louise Brough,USA,1923-03-11
-Ashleigh Barty,AUS,1996-04-24
-Helen Jacobs,USA,1908-08-06
-Angelique Kerber,GER,1988-01-18
-Margaret Osborne duPont,USA,1918-03-04
-Jelena Janković,SRB,1985-02-28
-Maureen Connolly,USA,1934-09-17
-Coco Gauff,USA,2004-03-13
-Tracy Austin,USA,1962-12-12
-Karolína Plíšková,CZE,1992-03-12
-Garbiñe Muguruza,ESP,1993-10-08
-Ana Ivanovic,SRB,1987-11-06
-Dinara Safina,RUS,1986-04-27
-Naomi Osaka,JPN,1997-10-16
-Li Na,CHN,1982-02-26
-Vera Zvonareva,RUS,1984-09-07
-Althea Gibson,USA,1927-08-25
-Mary Joe Fernández,USA,1971-08-19
-Darlene Hard,USA,1936-01-06
-Pam Shriver,USA,1962-07-04
-Madison Keys,USA,1995-02-17
-Pauline Betz Addie,USA,1919
-Nancy Richey,USA,1942-08-23
-Helena Suková,CZE,1965-02-23
-Kerry Melville Reid,AUS,1947-08-07
-Nadia Petrova,RUS,1982-06-08
-Anastasia Myskina,RUS,1981-07-08
-Zina Garrison,USA,1963-11-16
-Anke Huber,GER,1974-12-04
-Alice Marble,USA,1913-09-28
-Iva Majoli,CRO,1977-08-12
-Samantha Stosur,AUS,1984-03-30
-Mirra Andreeva,RUS,2007-04-29
-Patty Schnyder,SUI,1978-12-14
-Barbora Krejčíková,CZE,1995-12-18
-Belinda Bencic,SUI,1997-03-10
-Lesley Turner Bowrey,AUS,1942-08-16
-Amanda Coetzer,RSA,1971-10-22
-Dominika Cibulková,SVK,1989-05-06
-Nathalie Tauziat,FRA,1967-10-17
-Rosie Casals,USA,1948-09-16
-Wendy Turnbull,AUS,1952-11-26
-Daphne Akhurst,AUS,1903-04-22
-Ons Jabeur,TUN,1994-08-28
-Andrea Jaeger,USA,1965-06-04
-Sloane Stephens,USA,1993-03-20
-Marion Bartoli,FRA,1984-10-02
-Helga Niessen Masthoff,GER,1941-11-11
-Anastasia Pavlyuchenkova,RUS,1991-07-03
-Flavia Pennetta,ITA,1982-02-25
-Natasha Zvereva,BLR,1971-04-16
-Olga Morozova,URS,1949-02-22
-Caroline Garcia,FRA,1993-10-16
-Francesca Schiavone,ITA,1980-06-23
-Magdalena Maleeva,BUL,1975-04-01
-Angela Mortimer,GBR,1932-04-21
-Zheng Qinwen,CHN,2002-10-08
-Karolína Muchová,CZE,1996-08-21
-Kimiko Date,JPN,1970-09-28
-Sara Errani,ITA,1987-04-29
-Amanda Anisimova,USA,2001-08-31
-Daniela Hantuchová,SVK,1983-04-23
-Daria Kasatkina,AUS,1997-05-07
-Kiki Bertens,NED,1991-12-10
-Maria Sakkari,GRE,1995-07-25
-Françoise Dürr,FRA,1942-12-25
-Jelena Dokić,AUS,1983-04-12
-Chanda Rubin,USA,1976-02-18
-Manuela Maleeva-Fragnière,SUI,1967-02-14
-Sue Barker,GBR,1956-04-19
-Anett Kontaveit,EST,1995-12-24
-Sylvia Hanika,GER,1959-11-30
-Anna Chakvetadze,RUS,1987-03-05
-Jasmine Paolini,ITA,1996-01-04
-Johanna Konta,GBR,1991-05-17
-Sofia Kenin,USA,1998-11-14
-Katerina Maleeva,BUL,1969-05-07
-Lucie Šafářová,CZE,1987-02-04
-Paula Badosa,ESP,1997-11-15
-Claudia Kohde-Kilsch,GER,1963-12-11
-Elise Mertens,BEL,1995-11-17
-Helen Gourlay,AUS,1946-12-23
-Julie Heldman,USA,1945-12-08
-Lori McNeil,USA,1963-12-18
-Markéta Vondroušová,CZE,1999-06-28
-Andrea Petkovic,GER,1987-09-09
-Bertha Townsend,USA,1869
-Bianca Andreescu,CAN,2000-06-16
-Coral Buttsworth,AUS,1900-06-07
-Linda Nosková,CZE,2004-11-17
-Manuela Maleeva,SUI,1967-02-14
-Margaret Molesworth,AUS,1894-10-18
-Danielle Collins,USA,1993-12-13
-Roberta Vinci,ITA,1983-02-18
-Carla Suárez Navarro,ESP,1988-09-03
-Irina Spîrlea,ROU,1974-03-26
-Christine Truman,GBR,1941
-Ai Sugiyama,JPN,1975-07-05
-Anita Lizana,CHI,1915
-Betty Nuthall,GBR,1911
-Cilly Aussem,GER,1909
-Dianne Fromholtz,AUS,1956
-Donna Vekić,CRO,1996-06-28
-Dora Boothby,GBR,1881
-Ethel Thomson Larcombe,GBR,1879
-Jan Lehane,AUS,1941
-Kaia Kanepi,EST,1985-06-10
-Karen Krantzcke,AUS,1946-02-01
-Leylah Fernandez,CAN,2002-09-06
-Mabel Cahill,GBR,1863
-Margaret Scriven,GBR,1912
-Mary Carter Reitano,AUS,1934
-Maud Barger-Wallach,USA,1870
-Muriel Robb,GBR,1878
-Nelly Landry,FRA,1916-12-27
-Nicole Vaidišová,CZE,1989-04-23
-Sandrine Testud,FRA,1972-04-03
-Ekaterina Alexandrova,RUS,1994-11-15
-Judy Tegart-Dalton,AUS,1937-12-12
-Julie Halard-Decugis,FRA,1970-09-10
-Lesley Hunt,AUS,1950-05-29
-Marta Kostyuk,UKR,2002-06-28
-Sabine Lisicki,GER,1989-09-22
-Amy Frazier,USA,1972-09-19
-Julia Görges,GER,1988-11-02
-Liudmila Samsonova,RUS,1998-11-11
-Peaches Bartkowicz,USA,1949-04-16
-Sandra Cecchini,ITA,1965-02-27
-Anna Kournikova,RUS,1981-06-07
-Anna Smashnova,ISR,1976-07-16
-Ekaterina Makarova,RUS,1988-06-07
-Eugenie Bouchard,CAN,1994-02-25
-Lisa Raymond,USA,1973-08-10
-Diana Shnaider,RUS,2004-04-02
-Maja Chwalińska,POL,2001-10-11
-Iva Jovic,USA,2007-12-06
-Alexandra Eala,PHI,2005-05-23
-Sorana Cîrstea,ROU,1990-04-07
-Victoria Mboko,CAN,2006-08-26
-Marie Bouzková,CZE,1998-07-21
-Anna Kalinskaya,RUS,1998-12-02
-Emma Navarro,USA,2001-05-18
-Anastasia Potapova,AUT,2001-03-30
-Nikola Bartůňková,CZE,2006-02-25
-Sára Bejlek,CZE,2006-01-31
-Diane Parry,FRA,2002-09-01
-Peyton Stearns,USA,2001-10-08
-Talia Gibson,AUS,2004-06-18
-Wang Xinyu,CHN,2001-09-26
-Ashlyn Krueger,USA,2004-05-07
-Daria Snigur,UKR,2002-03-27
-Magda Linette,POL,1992-02-12
-Cristina Bucșa,ESP,1998-01-01
-Hailey Baptiste,USA,2001-11-03
-Kateřina Siniaková,CZE,1996-05-10
-Kimberly Birrell,AUS,1998-04-29
-Katie Boulter,GBR,1996-08-01
-Sonay Kartal,GBR,2001-10-28
-Magdalena Fręch,POL,1997-12-15
-Yulia Starodubtseva,UKR,2000-02-17
-Anhelina Kalinina,UKR,1997-02-07
-Clara Tauson,DEN,2002-12-21
-Alycia Parks,USA,2000-12-31
-Kamilla Rakhimova,UZB,2001-08-28
-Janice Tjen,INA,2002-05-06
-Zeynep Sönmez,TUR,2002-04-30
-Yulia Putintseva,KAZ,1995-01-07
-Caty McNally,USA,2001-11-20
-Tatjana Maria,GER,1987-08-08
-Elena-Gabriela Ruse,ROU,1997-11-06
-Camila Osorio,COL,2001-12-22
-Elisabetta Cocciaretto,ITA,2001-01-25
-Tamara Korpatsch,GER,1995-05-12
-Anna Bondár,HUN,1997-05-27
-Mayar Sherif,EGY,1996-05-05
-Alina Korneeva,RUS,2007-06-23
-Oleksandra Oliynykova,UKR,2001-01-03
-Katie Volynets,USA,2001-12-31
-Jaqueline Cristian,ROU,1998-06-05
-Wang Xiyu,CHN,2001-03-28
-Antonia Ružić,CRO,2003-01-20
-Tereza Valentová,CZE,2007-02-20
-Harriet Dart,GBR,1996-07-28
-Polina Kudermetova,UZB,2003-06-04
-Aliaksandra Sasnovich,BLR,1994-03-22
-Maya Joint,AUS,2006-04-16
-Taylor Townsend,USA,1996-04-16
-Viktorija Golubic,SUI,1992-10-16
-Sinja Kraus,AUT,2002-04-29
-Zhang Shuai,CHN,1989-01-21
-Fiona Ferro,FRA,1997-03-12
-Anna Blinkova,FRA,1998-09-10
-Anastasia Zakharova,RUS,2002-01-18
-Dayana Yastremska,UKR,2000-05-15
-Jéssica Bouzas Maneiro,ESP,2002-09-24
-Leyre Romero Gormaz,ESP,2002-04-06
-Panna Udvardy,HUN,1998-09-28
-Solana Sierra,ARG,2004-06-17
-Emma Raducanu,GBR,2002-11-13
-McCartney Kessler,USA,1999-07-08
-Petra Marčinko,CRO,2005-12-04
-Renata Zarazúa,MEX,1997-09-30
-Moyuka Uchijima,JPN,2001-08-11
-Julia Riera,ARG,2002-05-29
-Lucia Bronzetti,ITA,1998-12-10
-Elsa Jacquemot,FRA,2003-05-03
-Marina Bassols Ribera,ESP,1999-12-13
-Rebeka Masarova,SUI,1999-08-06
-Robin Montgomery,USA,2004-09-05
-Katie Swan,GBR,1999-03-24
-Tamara Zidanšek,SLO,1997-12-26
-Mary Pierce,FRA,1975-01-15
-Suzanne Lenglen,FRA,1899-05-24
-Blanche Bingley,GBR,1863-11-03
-Elena Rybakina,KAZ,1999-06-17
-Agnieszka Radwańska,POL,1989-03-06
-Hana Mandlíková,TCH,1962-02-19
-Ann Haydon-Jones,GBR,1938-10-17
-Elena Dementieva,RUS,1981-10-15
-Virginia Wade,GBR,1945-07-10
-Dorothea Lambert Chambers,GBR,1878-09-03
-Molla Mallory,USA,1884-03-06
-Charlotte Cooper,GBR,1870-09-22
-Lottie Dod,GBR,1871-09-24
-Elina Svitolina,UKR,1994-09-12
-Jessica Pegula,USA,1994-02-24
-Nancye Wynne Bolton,AUS,1916-12-02
-Shirley Fry Irvin,USA,1927-06-30
-Maud Watson,GBR,1864-10-09
-Elisabeth Moore,USA,1876-03-05
-May Sutton,USA,1886-09-25
-Jeļena Ostapenko,LAT,1997-06-08
-Simonne Mathieu,FRA,1908-01-31
-Ann Li,USA,2000-06-26
-Lilli Tagger,AUT,2008-02-17
-Lanlana Tararudee,THA,2004-07-07
-Claire Liu,USA,2000-05-25
-Kaitlin Quevedo,ESP,2006-02-13
-Maria Timofeeva,UZB,2003-11-18
-Mananchaya Sawangkaew,THA,2002-07-10
-Alina Charaeva,ARM,2002-05-27
-Darja Vidmanova,CZE,2003-01-09
-Taylah Preston,AUS,2005-10-27
-Francesca Jones,GBR,2000-09-19
-Kristina Liutova,RUS,2010-02-02
-Léolia Jeanjean,FRA,1995-08-14
-Lucrezia Stefanini,ITA,1998-05-15
-Hanne Vandewinkel,BEL,2004-05-21
-Julia Grabher,AUT,1996-07-02
-Laura Samson,CZE,2008-03-10
-Lisa Pigato,ITA,2003-06-21
-Katarzyna Kawa,POL,1992-11-17
-Noma Noha Akugue,GER,2003-12-02
-Tatiana Prozorova,RUS,2003-10-10
-Veronika Podrez,UKR,2007-01-11
-Oksana Selekhmeteva,ESP,2003-01-13
-Mia Pohánková,SVK,2008-10-21
-Clara Burel,FRA,2001-03-24
-Kayla Day,USA,1999-09-28
-Alexandra Shubladze,RUS,2005-09-06
-Elvina Kalieva,USA,2003-07-27
-Mary Stoiana,USA,2003-05-06
-Elizara Yaneva,BUL,2007-03-21
-Guiomar Maristany,ESP,1999-02-19
-Dominika Šálková,CZE,2004-06-28
-Joanna Garland,TPE,2001-07-16
-Andrea Lázaro García,ESP,1994-11-04
-Teodora Kostović,SRB,2007-06-28
-Simona Waltert,SUI,2000-12-13
-Jeline Vandromme,BEL,2007-11-16
-Alice Tubello,FRA,2001-01-30
-Darja Semenistaja,LAT,2002-09-16
-Han Shi,CHN,2005-05-30
-Emerson Jones,AUS,2008-07-07
-Veronika Erjavec,SLO,1999-12-30
+name,country,birth_date,source
+Martina Navratilova,USA,1956-10-18,wikipedia
+Steffi Graf,GER,1969-06-14,wikipedia
+Serena Williams,USA,1981-09-26,wikipedia
+Chris Evert,USA,1954-12-21,wikipedia
+Margaret Court,AUS,1942-07-16,wikipedia
+Monica Seles,YUG,1973-12-02,wikipedia
+Lindsay Davenport,USA,1976-06-08,wikipedia
+Martina Hingis,SUI,1980-09-30,wikipedia
+Venus Williams,USA,1980-06-17,wikipedia
+Justine Henin,BEL,1982-06-01,wikipedia
+Billie Jean King,USA,1943-11-22,wikipedia
+Maria Sharapova,RUS,1987-04-19,wikipedia
+Arantxa Sánchez Vicario,ESP,1971-12-18,wikipedia
+Helen Wills Moody,USA,1905-10-06,wikipedia
+Evonne Goolagong Cawley,AUS,1951-07-31,wikipedia
+Kim Clijsters,BEL,1983-06-08,wikipedia
+Aryna Sabalenka,BLR,1998-05-05,wikipedia
+Iga Świątek,POL,2001-05-31,wikipedia
+Simona Halep,ROU,1991-09-27,wikipedia
+Gabriela Sabatini,ARG,1970-05-16,wikipedia
+Caroline Wozniacki,DEN,1990-07-11,wikipedia
+Amélie Mauresmo,FRA,1979-07-05,wikipedia
+Victoria Azarenka,BLR,1989-07-31,wikipedia
+Conchita Martínez,ESP,1972-04-16,wikipedia
+Petra Kvitová,CZE,1990-03-08,wikipedia
+Jennifer Capriati,USA,1976-03-29,wikipedia
+Doris Hart,USA,1925-06-20,wikipedia
+Maria Bueno,BRA,1939-10-11,wikipedia
+Svetlana Kuznetsova,RUS,1985-06-27,wikipedia
+Jana Novotná,CZE,1968-10-02,wikipedia
+Louise Brough,USA,1923-03-11,wikipedia
+Ashleigh Barty,AUS,1996-04-24,wikipedia
+Helen Jacobs,USA,1908-08-06,wikipedia
+Angelique Kerber,GER,1988-01-18,wikipedia
+Margaret Osborne duPont,USA,1918-03-04,wikipedia
+Jelena Janković,SRB,1985-02-28,wikipedia
+Maureen Connolly,USA,1934-09-17,wikipedia
+Coco Gauff,USA,2004-03-13,wikipedia
+Tracy Austin,USA,1962-12-12,wikipedia
+Karolína Plíšková,CZE,1992-03-12,wikipedia
+Garbiñe Muguruza,ESP,1993-10-08,wikipedia
+Ana Ivanovic,SRB,1987-11-06,wikipedia
+Dinara Safina,RUS,1986-04-27,wikipedia
+Naomi Osaka,JPN,1997-10-16,wikipedia
+Li Na,CHN,1982-02-26,wikipedia
+Vera Zvonareva,RUS,1984-09-07,wikipedia
+Althea Gibson,USA,1927-08-25,wikipedia
+Mary Joe Fernández,USA,1971-08-19,wikipedia
+Darlene Hard,USA,1936-01-06,wikipedia
+Pam Shriver,USA,1962-07-04,wikipedia
+Madison Keys,USA,1995-02-17,wikipedia
+Pauline Betz Addie,USA,1919,wikipedia
+Nancy Richey,USA,1942-08-23,wikipedia
+Helena Suková,CZE,1965-02-23,wikipedia
+Kerry Melville Reid,AUS,1947-08-07,wikipedia
+Nadia Petrova,RUS,1982-06-08,wikipedia
+Anastasia Myskina,RUS,1981-07-08,wikipedia
+Zina Garrison,USA,1963-11-16,wikipedia
+Anke Huber,GER,1974-12-04,wikipedia
+Alice Marble,USA,1913-09-28,wikipedia
+Iva Majoli,CRO,1977-08-12,wikipedia
+Samantha Stosur,AUS,1984-03-30,wikipedia
+Mirra Andreeva,RUS,2007-04-29,wikipedia
+Patty Schnyder,SUI,1978-12-14,wikipedia
+Barbora Krejčíková,CZE,1995-12-18,wikipedia
+Belinda Bencic,SUI,1997-03-10,wikipedia
+Lesley Turner Bowrey,AUS,1942-08-16,wikipedia
+Amanda Coetzer,RSA,1971-10-22,wikipedia
+Dominika Cibulková,SVK,1989-05-06,wikipedia
+Nathalie Tauziat,FRA,1967-10-17,wikipedia
+Rosie Casals,USA,1948-09-16,wikipedia
+Wendy Turnbull,AUS,1952-11-26,wikipedia
+Daphne Akhurst,AUS,1903-04-22,wikipedia
+Ons Jabeur,TUN,1994-08-28,wikipedia
+Andrea Jaeger,USA,1965-06-04,wikipedia
+Sloane Stephens,USA,1993-03-20,wikipedia
+Marion Bartoli,FRA,1984-10-02,wikipedia
+Helga Niessen Masthoff,GER,1941-11-11,wikipedia
+Anastasia Pavlyuchenkova,RUS,1991-07-03,wikipedia
+Flavia Pennetta,ITA,1982-02-25,wikipedia
+Natasha Zvereva,BLR,1971-04-16,wikipedia
+Olga Morozova,URS,1949-02-22,wikipedia
+Caroline Garcia,FRA,1993-10-16,wikipedia
+Francesca Schiavone,ITA,1980-06-23,wikipedia
+Magdalena Maleeva,BUL,1975-04-01,wikipedia
+Angela Mortimer,GBR,1932-04-21,wikipedia
+Zheng Qinwen,CHN,2002-10-08,wikipedia
+Karolína Muchová,CZE,1996-08-21,wikipedia
+Kimiko Date,JPN,1970-09-28,wikipedia
+Sara Errani,ITA,1987-04-29,wikipedia
+Amanda Anisimova,USA,2001-08-31,wikipedia
+Daniela Hantuchová,SVK,1983-04-23,wikipedia
+Daria Kasatkina,AUS,1997-05-07,wikipedia
+Kiki Bertens,NED,1991-12-10,wikipedia
+Maria Sakkari,GRE,1995-07-25,wikipedia
+Françoise Dürr,FRA,1942-12-25,wikipedia
+Jelena Dokić,AUS,1983-04-12,wikipedia
+Chanda Rubin,USA,1976-02-18,wikipedia
+Manuela Maleeva-Fragnière,SUI,1967-02-14,wikipedia
+Sue Barker,GBR,1956-04-19,wikipedia
+Anett Kontaveit,EST,1995-12-24,wikipedia
+Sylvia Hanika,GER,1959-11-30,wikipedia
+Anna Chakvetadze,RUS,1987-03-05,wikipedia
+Jasmine Paolini,ITA,1996-01-04,wikipedia
+Johanna Konta,GBR,1991-05-17,wikipedia
+Sofia Kenin,USA,1998-11-14,wikipedia
+Katerina Maleeva,BUL,1969-05-07,wikipedia
+Lucie Šafářová,CZE,1987-02-04,wikipedia
+Paula Badosa,ESP,1997-11-15,wikipedia
+Claudia Kohde-Kilsch,GER,1963-12-11,wikipedia
+Elise Mertens,BEL,1995-11-17,wikipedia
+Helen Gourlay,AUS,1946-12-23,wikipedia
+Julie Heldman,USA,1945-12-08,wikipedia
+Lori McNeil,USA,1963-12-18,wikipedia
+Markéta Vondroušová,CZE,1999-06-28,wikipedia
+Andrea Petkovic,GER,1987-09-09,wikipedia
+Bertha Townsend,USA,1869,wikipedia
+Bianca Andreescu,CAN,2000-06-16,wikipedia
+Coral Buttsworth,AUS,1900-06-07,wikipedia
+Linda Nosková,CZE,2004-11-17,wikipedia
+Manuela Maleeva,SUI,1967-02-14,wikipedia
+Margaret Molesworth,AUS,1894-10-18,wikipedia
+Danielle Collins,USA,1993-12-13,wikipedia
+Roberta Vinci,ITA,1983-02-18,wikipedia
+Carla Suárez Navarro,ESP,1988-09-03,wikipedia
+Irina Spîrlea,ROU,1974-03-26,wikipedia
+Christine Truman,GBR,1941-01-16,"Néstor list (Google AI), year matches Wikipedia"
+Ai Sugiyama,JPN,1975-07-05,wikipedia
+Anita Lizana,CHI,1915-11-19,"Néstor list (Google AI), year matches Wikipedia"
+Betty Nuthall,GBR,1911-05-23,"Néstor list (Google AI), year matches Wikipedia"
+Cilly Aussem,GER,1909-01-04,"Néstor list (Google AI), year matches Wikipedia"
+Dianne Fromholtz,AUS,1956-08-10,"Néstor list (Google AI), year matches Wikipedia"
+Donna Vekić,CRO,1996-06-28,wikipedia
+Dora Boothby,GBR,1881-08-02,"Néstor list (Google AI), year matches Wikipedia"
+Ethel Thomson Larcombe,GBR,1879-06-08,"Néstor list (Google AI), year matches Wikipedia"
+Jan Lehane,AUS,1941-07-09,"Néstor list (Google AI), year matches Wikipedia"
+Kaia Kanepi,EST,1985-06-10,wikipedia
+Karen Krantzcke,AUS,1946-02-01,wikipedia
+Leylah Fernandez,CAN,2002-09-06,wikipedia
+Mabel Cahill,GBR,1863-04-02,"Néstor list (Google AI), year matches Wikipedia"
+Margaret Scriven,GBR,1912-08-17,"Néstor list (Google AI), year matches Wikipedia"
+Mary Carter Reitano,AUS,1934-11-29,"Néstor list (Google AI), year matches Wikipedia"
+Maud Barger-Wallach,USA,1870-06-15,"Néstor list (Google AI), year matches Wikipedia"
+Muriel Robb,GBR,1878-05-13,"Néstor list (Google AI), year matches Wikipedia"
+Nelly Landry,FRA,1916-12-27,wikipedia
+Nicole Vaidišová,CZE,1989-04-23,wikipedia
+Sandrine Testud,FRA,1972-04-03,wikipedia
+Ekaterina Alexandrova,RUS,1994-11-15,wikipedia
+Judy Tegart-Dalton,AUS,1937-12-12,wikipedia
+Julie Halard-Decugis,FRA,1970-09-10,wikipedia
+Lesley Hunt,AUS,1950-05-29,wikipedia
+Marta Kostyuk,UKR,2002-06-28,wikipedia
+Sabine Lisicki,GER,1989-09-22,wikipedia
+Amy Frazier,USA,1972-09-19,wikipedia
+Julia Görges,GER,1988-11-02,wikipedia
+Liudmila Samsonova,RUS,1998-11-11,wikipedia
+Peaches Bartkowicz,USA,1949-04-16,wikipedia
+Sandra Cecchini,ITA,1965-02-27,wikipedia
+Anna Kournikova,RUS,1981-06-07,wikipedia
+Anna Smashnova,ISR,1976-07-16,wikipedia
+Ekaterina Makarova,RUS,1988-06-07,wikipedia
+Eugenie Bouchard,CAN,1994-02-25,wikipedia
+Lisa Raymond,USA,1973-08-10,wikipedia
+Diana Shnaider,RUS,2004-04-02,wikipedia
+Maja Chwalińska,POL,2001-10-11,wikipedia
+Iva Jovic,USA,2007-12-06,wikipedia
+Alexandra Eala,PHI,2005-05-23,wikipedia
+Sorana Cîrstea,ROU,1990-04-07,wikipedia
+Victoria Mboko,CAN,2006-08-26,wikipedia
+Marie Bouzková,CZE,1998-07-21,wikipedia
+Anna Kalinskaya,RUS,1998-12-02,wikipedia
+Emma Navarro,USA,2001-05-18,wikipedia
+Anastasia Potapova,AUT,2001-03-30,wikipedia
+Nikola Bartůňková,CZE,2006-02-25,wikipedia
+Sára Bejlek,CZE,2006-01-31,wikipedia
+Diane Parry,FRA,2002-09-01,wikipedia
+Peyton Stearns,USA,2001-10-08,wikipedia
+Talia Gibson,AUS,2004-06-18,wikipedia
+Wang Xinyu,CHN,2001-09-26,wikipedia
+Ashlyn Krueger,USA,2004-05-07,wikipedia
+Daria Snigur,UKR,2002-03-27,wikipedia
+Magda Linette,POL,1992-02-12,wikipedia
+Cristina Bucșa,ESP,1998-01-01,wikipedia
+Hailey Baptiste,USA,2001-11-03,wikipedia
+Kateřina Siniaková,CZE,1996-05-10,wikipedia
+Kimberly Birrell,AUS,1998-04-29,wikipedia
+Katie Boulter,GBR,1996-08-01,wikipedia
+Sonay Kartal,GBR,2001-10-28,wikipedia
+Magdalena Fręch,POL,1997-12-15,wikipedia
+Yulia Starodubtseva,UKR,2000-02-17,wikipedia
+Anhelina Kalinina,UKR,1997-02-07,wikipedia
+Clara Tauson,DEN,2002-12-21,wikipedia
+Alycia Parks,USA,2000-12-31,wikipedia
+Kamilla Rakhimova,UZB,2001-08-28,wikipedia
+Janice Tjen,INA,2002-05-06,wikipedia
+Zeynep Sönmez,TUR,2002-04-30,wikipedia
+Yulia Putintseva,KAZ,1995-01-07,wikipedia
+Caty McNally,USA,2001-11-20,wikipedia
+Tatjana Maria,GER,1987-08-08,wikipedia
+Elena-Gabriela Ruse,ROU,1997-11-06,wikipedia
+Camila Osorio,COL,2001-12-22,wikipedia
+Elisabetta Cocciaretto,ITA,2001-01-25,wikipedia
+Tamara Korpatsch,GER,1995-05-12,wikipedia
+Anna Bondár,HUN,1997-05-27,wikipedia
+Mayar Sherif,EGY,1996-05-05,wikipedia
+Alina Korneeva,RUS,2007-06-23,wikipedia
+Oleksandra Oliynykova,UKR,2001-01-03,wikipedia
+Katie Volynets,USA,2001-12-31,wikipedia
+Jaqueline Cristian,ROU,1998-06-05,wikipedia
+Wang Xiyu,CHN,2001-03-28,wikipedia
+Antonia Ružić,CRO,2003-01-20,wikipedia
+Tereza Valentová,CZE,2007-02-20,wikipedia
+Harriet Dart,GBR,1996-07-28,wikipedia
+Polina Kudermetova,UZB,2003-06-04,wikipedia
+Aliaksandra Sasnovich,BLR,1994-03-22,wikipedia
+Maya Joint,AUS,2006-04-16,wikipedia
+Taylor Townsend,USA,1996-04-16,wikipedia
+Viktorija Golubic,SUI,1992-10-16,wikipedia
+Sinja Kraus,AUT,2002-04-29,wikipedia
+Zhang Shuai,CHN,1989-01-21,wikipedia
+Fiona Ferro,FRA,1997-03-12,wikipedia
+Anna Blinkova,FRA,1998-09-10,wikipedia
+Anastasia Zakharova,RUS,2002-01-18,wikipedia
+Dayana Yastremska,UKR,2000-05-15,wikipedia
+Jéssica Bouzas Maneiro,ESP,2002-09-24,wikipedia
+Leyre Romero Gormaz,ESP,2002-04-06,wikipedia
+Panna Udvardy,HUN,1998-09-28,wikipedia
+Solana Sierra,ARG,2004-06-17,wikipedia
+Emma Raducanu,GBR,2002-11-13,wikipedia
+McCartney Kessler,USA,1999-07-08,wikipedia
+Petra Marčinko,CRO,2005-12-04,wikipedia
+Renata Zarazúa,MEX,1997-09-30,wikipedia
+Moyuka Uchijima,JPN,2001-08-11,wikipedia
+Julia Riera,ARG,2002-05-29,wikipedia
+Lucia Bronzetti,ITA,1998-12-10,wikipedia
+Elsa Jacquemot,FRA,2003-05-03,wikipedia
+Marina Bassols Ribera,ESP,1999-12-13,wikipedia
+Rebeka Masarova,SUI,1999-08-06,wikipedia
+Robin Montgomery,USA,2004-09-05,wikipedia
+Katie Swan,GBR,1999-03-24,wikipedia
+Tamara Zidanšek,SLO,1997-12-26,wikipedia
+Mary Pierce,FRA,1975-01-15,wikipedia
+Suzanne Lenglen,FRA,1899-05-24,wikipedia
+Blanche Bingley,GBR,1863-11-03,wikipedia
+Elena Rybakina,KAZ,1999-06-17,wikipedia
+Agnieszka Radwańska,POL,1989-03-06,wikipedia
+Hana Mandlíková,TCH,1962-02-19,wikipedia
+Ann Haydon-Jones,GBR,1938-10-17,wikipedia
+Elena Dementieva,RUS,1981-10-15,wikipedia
+Virginia Wade,GBR,1945-07-10,wikipedia
+Dorothea Lambert Chambers,GBR,1878-09-03,wikipedia
+Molla Mallory,USA,1884-03-06,wikipedia
+Charlotte Cooper,GBR,1870-09-22,wikipedia
+Lottie Dod,GBR,1871-09-24,wikipedia
+Elina Svitolina,UKR,1994-09-12,wikipedia
+Jessica Pegula,USA,1994-02-24,wikipedia
+Nancye Wynne Bolton,AUS,1916-12-02,wikipedia
+Shirley Fry Irvin,USA,1927-06-30,wikipedia
+Maud Watson,GBR,1864-10-09,wikipedia
+Elisabeth Moore,USA,1876-03-05,wikipedia
+May Sutton,USA,1886-09-25,wikipedia
+Jeļena Ostapenko,LAT,1997-06-08,wikipedia
+Simonne Mathieu,FRA,1908-01-31,wikipedia
+Ann Li,USA,2000-06-26,wikipedia
+Lilli Tagger,AUT,2008-02-17,wikipedia
+Lanlana Tararudee,THA,2004-07-07,wikipedia
+Claire Liu,USA,2000-05-25,wikipedia
+Kaitlin Quevedo,ESP,2006-02-13,wikipedia
+Maria Timofeeva,UZB,2003-11-18,wikipedia
+Mananchaya Sawangkaew,THA,2002-07-10,wikipedia
+Alina Charaeva,ARM,2002-05-27,wikipedia
+Darja Vidmanova,CZE,2003-01-09,wikipedia
+Taylah Preston,AUS,2005-10-27,wikipedia
+Francesca Jones,GBR,2000-09-19,wikipedia
+Kristina Liutova,RUS,2010-02-02,wikipedia
+Léolia Jeanjean,FRA,1995-08-14,wikipedia
+Lucrezia Stefanini,ITA,1998-05-15,wikipedia
+Hanne Vandewinkel,BEL,2004-05-21,wikipedia
+Julia Grabher,AUT,1996-07-02,wikipedia
+Laura Samson,CZE,2008-03-10,wikipedia
+Lisa Pigato,ITA,2003-06-21,wikipedia
+Katarzyna Kawa,POL,1992-11-17,wikipedia
+Noma Noha Akugue,GER,2003-12-02,wikipedia
+Tatiana Prozorova,RUS,2003-10-10,wikipedia
+Veronika Podrez,UKR,2007-01-11,wikipedia
+Oksana Selekhmeteva,ESP,2003-01-13,wikipedia
+Mia Pohánková,SVK,2008-10-21,wikipedia
+Clara Burel,FRA,2001-03-24,wikipedia
+Kayla Day,USA,1999-09-28,wikipedia
+Alexandra Shubladze,RUS,2005-09-06,wikipedia
+Elvina Kalieva,USA,2003-07-27,wikipedia
+Mary Stoiana,USA,2003-05-06,wikipedia
+Elizara Yaneva,BUL,2007-03-21,wikipedia
+Guiomar Maristany,ESP,1999-02-19,wikipedia
+Dominika Šálková,CZE,2004-06-28,wikipedia
+Joanna Garland,TPE,2001-07-16,wikipedia
+Andrea Lázaro García,ESP,1994-11-04,wikipedia
+Teodora Kostović,SRB,2007-06-28,wikipedia
+Simona Waltert,SUI,2000-12-13,wikipedia
+Jeline Vandromme,BEL,2007-11-16,wikipedia
+Alice Tubello,FRA,2001-01-30,wikipedia
+Darja Semenistaja,LAT,2002-09-16,wikipedia
+Han Shi,CHN,2005-05-30,wikipedia
+Emerson Jones,AUS,2008-07-07,wikipedia
+Veronika Erjavec,SLO,1999-12-30,wikipedia
+Louisa Martin,,1865-09-03,Néstor list (Google AI) - to verify
+Sylvia Lance Harper,,1895-10-17,Néstor list (Google AI) - to verify
+Renáta Tomanová,,1954-12-09,Néstor list (Google AI) - to verify
+Maria Kirilenko,,1987-01-25,Néstor list (Google AI) - to verify
+Timea Bacsinszky,,1989-06-08,Néstor list (Google AI) - to verify
+Alicia Molik,,1981-01-27,Néstor list (Google AI) - to verify
+Aline Terry,,1872-01-01,Néstor list (Google AI) - to verify
+Alizé Cornet,,1990-01-22,Néstor list (Google AI) - to verify
+Anastasija Sevastova,,1990-04-13,Néstor list (Google AI) - to verify
+Elena Vesnina,,1986-08-01,Néstor list (Google AI) - to verify
+Elizabeth Ryan,,1892-02-05,Néstor list (Google AI) - to verify
+Ellen Hansell,,1869-09-28,Néstor list (Google AI) - to verify
+Ellen Roosevelt,,1868-08-20,Néstor list (Google AI) - to verify
+Emily Hood Westacott,,1910-05-06,Néstor list (Google AI) - to verify
+Evelyn Sears,,1875-03-09,Néstor list (Google AI) - to verify
+Helen Hellwig,,1874-03-01,Néstor list (Google AI) - to verify
+Helen Homans,,1878-12-07,Néstor list (Google AI) - to verify
+Jadwiga Jędrzejowska,,1912-10-15,Néstor list (Google AI) - to verify
+Janet Newberry,,1953-08-06,Néstor list (Google AI) - to verify
+Lena Rice,,1866-06-21,Néstor list (Google AI) - to verify
+Lilí Álvarez,,1905-05-09,Néstor list (Google AI) - to verify
+Myrtle McAteer,,1878-06-12,Néstor list (Google AI) - to verify
+Patricia Canning Todd,,1922-07-22,Néstor list (Google AI) - to verify
+Regina Maršíková,,1958-12-11,Néstor list (Google AI) - to verify
+Shirley Bloomer,,1934-06-13,Néstor list (Google AI) - to verify
+Zsuzsa Körmöczy,,1924-08-25,Néstor list (Google AI) - to verify
+Anabel Medina Garrigues,,1982-07-31,Néstor list (Google AI) - to verify
+Barbara Paulus,,1970-09-01,Néstor list (Google AI) - to verify
+Barbara Potter,,1961-10-22,Néstor list (Google AI) - to verify
+Betty Stöve,,1945-06-24,Néstor list (Google AI) - to verify
+Catarina Lindqvist,,1963-06-13,Néstor list (Google AI) - to verify
+CoCo Vandeweghe,,1991-12-06,Néstor list (Google AI) - to verify
+Dominique Van Roost,,1973-06-01,Néstor list (Google AI) - to verify
+Gail Chanfreau,,1945-04-03,Néstor list (Google AI) - to verify
+Shahar Pe'er,,1987-05-01,Néstor list (Google AI) - to verify
+Tatiana Golovin,,1988-01-25,Néstor list (Google AI) - to verify
+Winnie Shaw,,1947-01-18,Néstor list (Google AI) - to verify
+Alice Tym,,1942-11-28,Néstor list (Google AI) - to verify
+Beatriz Haddad Maia,,1996-05-30,Néstor list (Google AI) - to verify
+Elena Likhovtseva,,1975-09-08,Néstor list (Google AI) - to verify
+Jo Durie,,1960-07-27,Néstor list (Google AI) - to verify
+Kathy Jordan,,1959-12-03,Néstor list (Google AI) - to verify
+Meghann Shaughnessy,,1979-04-13,Néstor list (Google AI) - to verify
+Paola Suárez,,1976-06-23,Néstor list (Google AI) - to verify
+Veronika Kudermetova,,1997-04-24,Néstor list (Google AI) - to verify
+Brenda Schultz-McCarthy,,1970-12-28,Néstor list (Google AI) - to verify
+Dorothy Cheney,,1916-09-01,Néstor list (Google AI) - to verify
+Henrieta Nagyová,,1978-12-15,Néstor list (Google AI) - to verify
+Judith Wiesner,,1966-03-02,Néstor list (Google AI) - to verify
+Kathy Rinaldi,,1967-03-24,Néstor list (Google AI) - to verify
+Kazuko Sawamatsu,,1951-01-05,Néstor list (Google AI) - to verify
+Kristina Mladenovic,,1993-05-14,Néstor list (Google AI) - to verify
+Linda Tuero,,1950-10-21,Néstor list (Google AI) - to verify
+Sharon Walsh,,1952-02-24,Néstor list (Google AI) - to verify
+Zheng Jie,,1983-07-05,Néstor list (Google AI) - to verify
+Ágnes Szávay,,1988-12-29,Néstor list (Google AI) - to verify
+Agnes Morton,,1872-03-06,Néstor list (Google AI) - to verify
+Barbara Jordan,,1957-04-02,Néstor list (Google AI) - to verify
+Beryl Penrose,,1930-12-22,Néstor list (Google AI) - to verify
+Bettina Bunge,,1963-06-13,Néstor list (Google AI) - to verify
+Camila Giorgi,,1991-12-30,Néstor list (Google AI) - to verify
+Chris O'Neil,,1956-03-19,Néstor list (Google AI) - to verify
+Christina Sandberg,,1948-01-11,Néstor list (Google AI) - to verify
+Corinne Molesworth,,1949-06-18,Néstor list (Google AI) - to verify
+Dorothy Head Knode,,1925-07-04,Néstor list (Google AI) - to verify
+Eileen Bennett Whittingstall,,1907-07-16,Néstor list (Google AI) - to verify
+Fabiola Zuluaga,,1979-01-07,Néstor list (Google AI) - to verify
+Irina-Camelia Begu,,1990-08-26,Néstor list (Google AI) - to verify
+Karen Hantze Susman,,1942-12-11,Néstor list (Google AI) - to verify
+Kea Bouman,,1903-11-23,Néstor list (Google AI) - to verify
+Leila Meskhi,,1968-01-05,Néstor list (Google AI) - to verify
+Louise Hammond Raymond,,1886-12-29,Néstor list (Google AI) - to verify
+Magdaléna Rybáriková,,1988-10-04,Néstor list (Google AI) - to verify
+Marion Zinderstein,,1896-05-06,Néstor list (Google AI) - to verify
+María José Martínez Sánchez,,1982-08-12,Néstor list (Google AI) - to verify
+Nell Hall Hopman,,1909-03-09,Néstor list (Google AI) - to verify
+Ruxandra Dragomir,,1972-10-24,Néstor list (Google AI) - to verify
+Sabine Appelmans,,1972-04-22,Néstor list (Google AI) - to verify
+Silvia Farina Elia,,1972-04-27,Néstor list (Google AI) - to verify
+Yanina Wickmayer,,1989-10-20,Néstor list (Google AI) - to verify
+Yayuk Basuki,,1970-11-30,Néstor list (Google AI) - to verify
+Yola Ramírez,,1935-03-01,Néstor list (Google AI) - to verify
+Aravane Rezaï,,1987-03-14,Néstor list (Google AI) - to verify
+Barbara Schett,,1976-03-10,Néstor list (Google AI) - to verify
+Betsy Nagelsen,,1956-10-23,Néstor list (Google AI) - to verify
+Brenda Schultz,,1970-12-28,Néstor list (Google AI) - to verify
+Carling Bassett,,1967-10-09,Néstor list (Google AI) - to verify
+Elena Bovina,,1983-03-10,Néstor list (Google AI) - to verify
+Jennifer Brady,,1995-04-12,Néstor list (Google AI) - to verify
+Julie Halard,,1970-09-10,Néstor list (Google AI) - to verify
+Katarina Srebotnik,,1981-03-12,Néstor list (Google AI) - to verify
+Kathleen Horvath,,1965-08-25,Néstor list (Google AI) - to verify
+Laura duPont,,1949-05-04,Néstor list (Google AI) - to verify
+Marie Neumannová,,1946-08-22,Néstor list (Google AI) - to verify
+Odile de Roubin,,1948-08-27,Néstor list (Google AI) - to verify
+Peng Shuai,,1986-01-08,Néstor list (Google AI) - to verify
+Tsvetana Pironkova,,1987-09-13,Néstor list (Google AI) - to verify
+Alison Riske,,1990-07-03,Néstor list (Google AI) - to verify
+Alison Van Uytvanck,,1994-03-26,Néstor list (Google AI) - to verify
+Bonnie Gadusek,,1963-09-11,Néstor list (Google AI) - to verify
+Eleni Daniilidou,,1982-09-19,Néstor list (Google AI) - to verify
+Florența Mihai,,1955-09-02,Néstor list (Google AI) - to verify
+Gigi Fernández,,1964-02-22,Néstor list (Google AI) - to verify
+Gretchen Magers,,1964-02-07,Néstor list (Google AI) - to verify
+Helen Kelesi,,1969-11-15,Néstor list (Google AI) - to verify
+Isabel Cueto,,1968-12-03,Néstor list (Google AI) - to verify
+Jil Teichmann,,1997-07-15,Néstor list (Google AI) - to verify
+Judith Dibar,,1945-07-07,Néstor list (Google AI) - to verify
+Karina Habšudová,,1973-08-02,Néstor list (Google AI) - to verify
+Laura Siegemund,,1988-03-04,Néstor list (Google AI) - to verify
+Lesia Tsurenko,,1989-05-30,Néstor list (Google AI) - to verify
+Meredith McGrath,,1971-04-28,Néstor list (Google AI) - to verify
+Monica Puig,,1993-09-27,Néstor list (Google AI) - to verify
+Raffaella Reggi,,1965-11-27,Néstor list (Google AI) - to verify
+Sabine Hack,,1969-07-12,Néstor list (Google AI) - to verify
+Stephanie Rehe,,1969-11-05,Néstor list (Google AI) - to verify
+Tamira Paszek,,1990-12-06,Néstor list (Google AI) - to verify
+Vlasta Vopičková,,1944-03-26,Néstor list (Google AI) - to verify
+Wang Shi-ting,,1973-10-19,Néstor list (Google AI) - to verify
+Alona Bondarenko,,1984-08-13,Néstor list (Google AI) - to verify
+Anna-Lena Grönefeld,,1985-06-04,Néstor list (Google AI) - to verify
+Anne Minter,,1963-04-03,Néstor list (Google AI) - to verify
+Barbora Strýcová,,1986-03-28,Néstor list (Google AI) - to verify
+Ceci Martinez,,1947-05-24,Néstor list (Google AI) - to verify
+Christine Matison,,1951-10-27,Néstor list (Google AI) - to verify
+Elena Subirats,,1947-12-30,Néstor list (Google AI) - to verify
+Fiorella Bonicelli,,1951-12-21,Néstor list (Google AI) - to verify
+Helga Hösl,,1940-02-02,Néstor list (Google AI) - to verify
+Hsieh Su-wei,,1986-01-04,Néstor list (Google AI) - to verify
+Joyce Williams,,1944-05-07,Néstor list (Google AI) - to verify
+Katja Ebbinghaus,,1948-06-01,Néstor list (Google AI) - to verify
+Lisa Bonder,,1965-10-16,Néstor list (Google AI) - to verify
+Lorraine Coghlan Robinson,,1937-09-23,Néstor list (Google AI) - to verify
+Magüi Serna,,1979-03-01,Néstor list (Google AI) - to verify
+Marcie Louie,,1953-09-10,Néstor list (Google AI) - to verify
+Marijke Schaar,,1944-10-25,Néstor list (Google AI) - to verify
+Mary-Ann Eisel,,1946-11-25,Néstor list (Google AI) - to verify
+Mirjana Lučić,,1982-03-09,Néstor list (Google AI) - to verify
+Mona Barthel,,1990-07-11,Néstor list (Google AI) - to verify
+Nancy Gunter,,1942-08-23,Néstor list (Google AI) - to verify
+Naoko Sawamatsu,,1973-03-23,Néstor list (Google AI) - to verify
+Natalia Medvedeva,,1971-11-15,Néstor list (Google AI) - to verify
+Patti Hogan,,1949-12-21,Néstor list (Google AI) - to verify
+Petra Martić,,1991-01-19,Néstor list (Google AI) - to verify
+Sally Holdsworth,,1945-07-23,Néstor list (Google AI) - to verify
+Suzana Petersen,,1947-12-22,Néstor list (Google AI) - to verify
+Tamarine Tanasugarn,,1977-05-24,Néstor list (Google AI) - to verify
+Virginia Ruano Pascual,,1973-09-21,Néstor list (Google AI) - to verify
+Virginie Razzano,,1983-05-12,Néstor list (Google AI) - to verify
+Wang Qiang,,1992-01-14,Néstor list (Google AI) - to verify
+Yvonne Vermaak,,1956-12-18,Néstor list (Google AI) - to verify
