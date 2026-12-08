@@ -1,0 +1,34 @@
+# Racket GOAT – rebuild the GOAT rankings whenever our compiled facts change.
+name: Build GOAT rankings
+
+on:
+  push:
+    paths: ["data/own/**", "scripts/**", "tests/**"]
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Tests
+        run: python -m pytest -q tests
+      - name: Merge season files into results.csv
+        run: python scripts/merge_seasons.py data/own
+      - name: Build JSON
+        run: python scripts/build_goat_data.py --format own --raw data/own --out public/data
+      - name: Commit if changed
+        run: |
+          git config user.name "racket-goat-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add public/data/*.json data/own/atp/results.csv data/own/wta/results.csv
+          if git diff --cached --quiet; then echo "No changes."; else git commit -m "GOAT rankings $(date -u +%F)"; git push; fi
