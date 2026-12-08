@@ -1,0 +1,43 @@
+year,event,tier,date,round,winner,loser,winner_seed,loser_seed,source
+1952,Australian Open,G,1952-01-01,QF,,Ken Rosewall,,,https://en.wikipedia.org/wiki/Ken_Rosewall_career_statistics
+1952,US Open,G,1952-08-01,QF,Gardnar Mulloy,Ken Rosewall,,,https://en.wikipedia.org/wiki/Ken_Rosewall
+1953,Australian Open,G,1953-01-01,F,Ken Rosewall,Mervyn Rose,,,https://en.wikipedia.org/wiki/Ken_Rosewall_career_statistics
+1953,French Open,G,1953-05-01,F,Ken Rosewall,Vic Seixas,,,https://en.wikipedia.org/wiki/Ken_Rosewall_career_statistics
+1953,Wimbledon,G,1953-06-01,QF,Kurt Nielsen,Ken Rosewall,,,https://en.wikipedia.org/wiki/Ken_Rosewall
+1953,US Open,G,1953-08-01,SF,Tony Trabert,Ken Rosewall,,,https://en.wikipedia.org/wiki/Ken_Rosewall
+1954,Australian Open,G,1954-01-01,SF,Mervyn Rose,Ken Rosewall,,,https://en.wikipedia.org/wiki/Ken_Rosewall
+1954,Wimbledon,G,1954-06-01,F,Jaroslav Drobný,Ken Rosewall,,,https://en.wikipedia.org/wiki/Ken_Rosewall_career_statistics
+1954,US Open,G,1954-08-01,SF,Rex Hartwig,Ken Rosewall,,,https://en.wikipedia.org/wiki/Ken_Rosewall
+1955,Australian Open,G,1955-01-01,F,Ken Rosewall,Lew Hoad,,,https://en.wikipedia.org/wiki/Ken_Rosewall_career_statistics
+1955,Wimbledon,G,1955-06-01,SF,Kurt Nielsen,Ken Rosewall,,,https://en.wikipedia.org/wiki/Ken_Rosewall
+1955,US Open,G,1955-08-01,F,Tony Trabert,Ken Rosewall,,,https://en.wikipedia.org/wiki/Ken_Rosewall_career_statistics
+1956,Australian Open,G,1956-01-01,F,Lew Hoad,Ken Rosewall,,,https://en.wikipedia.org/wiki/Ken_Rosewall_career_statistics
+1956,Wimbledon,G,1956-06-01,F,Lew Hoad,Ken Rosewall,,,https://en.wikipedia.org/wiki/Ken_Rosewall_career_statistics
+1956,US Open,G,1956-08-01,F,Ken Rosewall,Lew Hoad,,,https://en.wikipedia.org/wiki/Ken_Rosewall_career_statistics
+1957,US Pro,P,1957-06-01,SF,Pancho Segura,Ken Rosewall,,,https://en.wikipedia.org/wiki/Ken_Rosewall
+1957,Wembley Pro,P,1957-09-01,F,Ken Rosewall,Pancho Segura,,,https://en.wikipedia.org/wiki/Ken_Rosewall_career_statistics
+1958,French Pro,P,1958-06-01,F,Ken Rosewall,Lew Hoad,,,https://en.wikipedia.org/wiki/Ken_Rosewall_career_statistics
+1958,Wembley Pro,P,1958-09-01,SF,Tony Trabert,Ken Rosewall,,,https://en.wikipedia.org/wiki/Ken_Rosewall
+1959,French Pro,P,1959-06-01,SF,,Ken Rosewall,,,https://en.wikipedia.org/wiki/Ken_Rosewall_career_statistics
+1959,Wembley Pro,P,1959-09-01,SF,,Ken Rosewall,,,https://en.wikipedia.org/wiki/Ken_Rosewall_career_statistics
+1960,French Pro,P,1960-06-01,F,Ken Rosewall,Lew Hoad,,,https://en.wikipedia.org/wiki/Ken_Rosewall_career_statistics
+1960,Wembley Pro,P,1960-09-01,F,Ken Rosewall,Pancho Segura,,,https://en.wikipedia.org/wiki/Ken_Rosewall_career_statistics
+1961,French Pro,P,1961-06-01,F,Ken Rosewall,Pancho Gonzales,,,https://en.wikipedia.org/wiki/Ken_Rosewall_career_statistics
+1961,Wembley Pro,P,1961-09-01,F,Ken Rosewall,Lew Hoad,,,https://en.wikipedia.org/wiki/Ken_Rosewall_career_statistics
+1962,French Pro,P,1962-06-01,F,Ken Rosewall,Andrés Gimeno,,,https://en.wikipedia.org/wiki/Ken_Rosewall_career_statistics
+1962,Wembley Pro,P,1962-09-01,F,Ken Rosewall,Lew Hoad,,,https://en.wikipedia.org/wiki/Ken_Rosewall_career_statistics
+1963,US Pro,P,1963-06-01,F,Ken Rosewall,Rod Laver,,,https://en.wikipedia.org/wiki/Ken_Rosewall_career_statistics
+1963,French Pro,P,1963-06-01,F,Ken Rosewall,Rod Laver,,,https://en.wikipedia.org/wiki/Ken_Rosewall_career_statistics
+1963,Wembley Pro,P,1963-09-01,F,Ken Rosewall,Lew Hoad,,,https://en.wikipedia.org/wiki/Ken_Rosewall_career_statistics
+1964,US Pro,P,1964-06-01,SF,Rod Laver,Ken Rosewall,,,https://en.wikipedia.org/wiki/Ken_Rosewall
+1964,French Pro,P,1964-06-01,F,Ken Rosewall,Rod Laver,,,https://en.wikipedia.org/wiki/Ken_Rosewall_career_statistics
+1964,Wembley Pro,P,1964-09-01,F,Rod Laver,Ken Rosewall,,,https://en.wikipedia.org/wiki/Ken_Rosewall_career_statistics
+1965,US Pro,P,1965-06-01,F,Ken Rosewall,Rod Laver,,,https://en.wikipedia.org/wiki/Ken_Rosewall_career_statistics
+1965,French Pro,P,1965-06-01,F,Ken Rosewall,Rod Laver,,,https://en.wikipedia.org/wiki/Ken_Rosewall_career_statistics
+1965,Wembley Pro,P,1965-09-01,SF,,Ken Rosewall,,,https://en.wikipedia.org/wiki/Ken_Rosewall_career_statistics
+1966,US Pro,P,1966-06-01,F,Rod Laver,Ken Rosewall,,,https://en.wikipedia.org/wiki/Ken_Rosewall_career_statistics
+1966,French Pro,P,1966-06-01,F,Ken Rosewall,Rod Laver,,,https://en.wikipedia.org/wiki/Ken_Rosewall_career_statistics
+1966,Wembley Pro,P,1966-09-01,F,Rod Laver,Ken Rosewall,,,https://en.wikipedia.org/wiki/Ken_Rosewall_career_statistics
+1967,US Pro,P,1967-06-01,SF,,Ken Rosewall,,,https://en.wikipedia.org/wiki/Ken_Rosewall_career_statistics
+1967,French Pro,P,1967-06-01,SF,,Ken Rosewall,,,https://en.wikipedia.org/wiki/Ken_Rosewall_career_statistics
+1967,Wembley Pro,P,1967-09-01,F,Rod Laver,Ken Rosewall,,,https://en.wikipedia.org/wiki/Ken_Rosewall_career_statistics

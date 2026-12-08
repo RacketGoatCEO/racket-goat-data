@@ -1,0 +1,147 @@
+year,event,tier,date,round,winner,loser,winner_seed,loser_seed,source
+1968,Australian Open,G,1968-01-19,F,Bill Bowrey,Juan Gisbert Sr.,1,,https://en.wikipedia.org/wiki/1968_Australian_Championships_%E2%80%93_Men%27s_singles
+1968,Australian Open,G,1968-01-19,SF,,Ray Ruffels,,,https://en.wikipedia.org/wiki/1968_Australian_Championships_%E2%80%93_Men%27s_singles
+1968,Australian Open,G,1968-01-19,SF,,Barry Phillips-Moore,,,https://en.wikipedia.org/wiki/1968_Australian_Championships_%E2%80%93_Men%27s_singles
+1968,Australian Open,G,1968-01-19,QF,,Manuel Orantes,,,https://en.wikipedia.org/wiki/1968_Australian_Championships_%E2%80%93_Men%27s_singles
+1968,Australian Open,G,1968-01-19,QF,,Dick Crealy,,,https://en.wikipedia.org/wiki/1968_Australian_Championships_%E2%80%93_Men%27s_singles
+1968,Australian Open,G,1968-01-19,QF,,Mike Belkin,,,https://en.wikipedia.org/wiki/1968_Australian_Championships_%E2%80%93_Men%27s_singles
+1968,Australian Open,G,1968-01-19,QF,,Phil Dent,,,https://en.wikipedia.org/wiki/1968_Australian_Championships_%E2%80%93_Men%27s_singles
+1968,French Open,G,1968-05-27,F,Ken Rosewall,Rod Laver,2,1,https://en.wikipedia.org/wiki/1968_French_Open_%E2%80%93_Men%27s_singles
+1968,French Open,G,1968-05-27,SF,Ken Rosewall,Andrés Gimeno,2,3,https://en.wikipedia.org/wiki/1968_French_Open_%E2%80%93_Men%27s_singles
+1968,French Open,G,1968-05-27,SF,Rod Laver,Pancho Gonzales,1,5,https://en.wikipedia.org/wiki/1968_French_Open_%E2%80%93_Men%27s_singles
+1968,French Open,G,1968-05-27,QF,Ken Rosewall,Thomaz Koch,2,,https://en.wikipedia.org/wiki/1968_French_Open_%E2%80%93_Men%27s_singles
+1968,French Open,G,1968-05-27,QF,Andrés Gimeno,Boro Jovanović,3,,https://en.wikipedia.org/wiki/1968_French_Open_%E2%80%93_Men%27s_singles
+1968,French Open,G,1968-05-27,QF,Pancho Gonzales,Roy Emerson,5,4,https://en.wikipedia.org/wiki/1968_French_Open_%E2%80%93_Men%27s_singles
+1968,French Open,G,1968-05-27,QF,Rod Laver,Ion Țiriac,1,9,https://en.wikipedia.org/wiki/1968_French_Open_%E2%80%93_Men%27s_singles
+1968,Wimbledon,G,1968-06-24,F,Rod Laver,Tony Roche,1,15,https://tennis-db.com/tournaments/256/wimbledon?season=1968
+1968,Wimbledon,G,1968-06-24,SF,Rod Laver,Arthur Ashe,1,13,https://tennis-db.com/tournaments/256/wimbledon?season=1968
+1968,Wimbledon,G,1968-06-24,SF,Tony Roche,Clark Graebner,15,,https://tennis-db.com/tournaments/256/wimbledon?season=1968
+1968,Wimbledon,G,1968-06-24,QF,Rod Laver,Dennis Ralston,1,9,https://tennis-db.com/tournaments/256/wimbledon?season=1968
+1968,Wimbledon,G,1968-06-24,QF,Arthur Ashe,Tom Okker,13,12,https://tennis-db.com/tournaments/256/wimbledon?season=1968
+1968,Wimbledon,G,1968-06-24,QF,Clark Graebner,Ray Moore,,,https://tennis-db.com/tournaments/256/wimbledon?season=1968
+1968,Wimbledon,G,1968-06-24,QF,Tony Roche,Butch Buchholz,15,10,https://tennis-db.com/tournaments/256/wimbledon?season=1968
+1968,US Open,G,1968-08-29,F,Arthur Ashe,Tom Okker,5,8,https://mdwiki.org/wiki/1968_US_Open_%E2%80%93_Men%27s_Singles
+1968,US Open,G,1968-08-29,SF,Arthur Ashe,Clark Graebner,5,7,https://mdwiki.org/wiki/1968_US_Open_%E2%80%93_Men%27s_Singles
+1968,US Open,G,1968-08-29,SF,Tom Okker,Ken Rosewall,8,3,https://mdwiki.org/wiki/1968_US_Open_%E2%80%93_Men%27s_Singles
+1968,US Open,G,1968-08-29,QF,Arthur Ashe,Cliff Drysdale,5,16,https://mdwiki.org/wiki/1968_US_Open_%E2%80%93_Men%27s_Singles
+1968,US Open,G,1968-08-29,QF,Clark Graebner,John Newcombe,7,4,https://mdwiki.org/wiki/1968_US_Open_%E2%80%93_Men%27s_Singles
+1968,US Open,G,1968-08-29,QF,Ken Rosewall,Dennis Ralston,3,6,https://mdwiki.org/wiki/1968_US_Open_%E2%80%93_Men%27s_Singles
+1968,US Open,G,1968-08-29,QF,Tom Okker,Pancho Gonzales,8,13,https://mdwiki.org/wiki/1968_US_Open_%E2%80%93_Men%27s_Singles
+1968,Monte Carlo,M,1968-04-08,F,Nicola Pietrangeli,Alex Metreveli,,,https://www.the-sports.org/tennis-1968-masters-series-monte-carlo-epr111871.html
+1968,Monte Carlo,M,1968-04-08,SF,Nicola Pietrangeli,Toomas Leius,,,https://www.the-sports.org/tennis-1968-masters-series-monte-carlo-epr111871.html
+1968,Monte Carlo,M,1968-04-08,SF,Alex Metreveli,Milan Holeček,,,https://www.the-sports.org/tennis-1968-masters-series-monte-carlo-epr111871.html
+1968,Rome,M,1968-05-06,F,Tom Okker,Bob Hewitt,,,https://tennis-db.com/tournaments/246/italian-open?season=1968
+1968,Rome,M,1968-05-06,SF,Tom Okker,Barry Phillips-Moore,,,https://tennis-db.com/tournaments/246/italian-open?season=1968
+1968,Rome,M,1968-05-06,SF,Bob Hewitt,Alex Metreveli,,,https://tennis-db.com/tournaments/246/italian-open?season=1968
+1968,Cincinnati,M,1968-07-07,F,Bill Harris,Tom Gorman,,,https://tennis-db.com/tournaments/265/cincinnati-open?season=1968
+1968,Cincinnati,M,1968-07-07,SF,Tom Gorman,Jaime Fillol,,,https://tennis-db.com/tournaments/265/cincinnati-open?season=1968
+1968,Cincinnati,M,1968-07-07,SF,Bill Harris,Allan Stone,,,https://tennis-db.com/tournaments/265/cincinnati-open?season=1968
+1968,Hamburg,M,1968-08-05,F,John Newcombe,Cliff Drysdale,,,https://tennis-db.com/tournaments/247/hamburg-open?season=1968
+1968,Hamburg,M,1968-08-05,SF,Cliff Drysdale,Wilhelm Bungert,,,https://tennis-db.com/tournaments/247/hamburg-open?season=1968
+1968,Hamburg,M,1968-08-05,SF,John Newcombe,Nikola Pilić,,,https://tennis-db.com/tournaments/247/hamburg-open?season=1968
+1968,Canada,M,1968-08-12,F,Ramanathan Krishnan,Torben Ulrich,,,https://tennis-db.com/tournaments/264/canadian-open?season=1968
+1968,Canada,M,1968-08-12,SF,Ramanathan Krishnan,Marcelo Lara,,,https://tennis-db.com/tournaments/264/canadian-open?season=1968
+1968,Canada,M,1968-08-12,SF,Torben Ulrich,Mike Belkin,,,https://tennis-db.com/tournaments/264/canadian-open?season=1968
+1968,Cape Town,B,1968-01-01,F,Jan Leschly,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Perth,B,1968-01-01,F,Bill Bowrey,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Bloemfontein,B,1968-01-08,F,Marty Riessen,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Hobart,B,1968-01-08,F,Ray Ruffels,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Durban,B,1968-01-14,F,Robert Maud,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Sydney WCT (New South Wales Pro),B,1968-01-20,F,Tony Roche,Nikola Pilić,,,https://en.wikipedia.org/wiki/1968_World_Championship_Tennis_circuit
+1968,Auckland,B,1968-01-31,F,Barry Phillips-Moore,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Richmond,B,1968-02-02,F,Arthur Ashe,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Shreveport WCT,B,1968-02-08,F,Dennis Ralston,Butch Buchholz,,,https://en.wikipedia.org/wiki/1968_World_Championship_Tennis_circuit
+1968,Philadelphia,B,1968-02-08,F,Manuel Santana,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Miami WCT,B,1968-02-09,F,Butch Buchholz,Tony Roche,,,https://en.wikipedia.org/wiki/1968_World_Championship_Tennis_circuit
+1968,Salisbury,B,1968-02-12,F,Cliff Richey,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Houston WCT,B,1968-02-13,F,Butch Buchholz,Dennis Ralston,,,https://en.wikipedia.org/wiki/1968_World_Championship_Tennis_circuit
+1968,New Orleans WCT,B,1968-02-16,F,Cliff Drysdale,John Newcombe,,,https://en.wikipedia.org/wiki/1968_World_Championship_Tennis_circuit
+1968,Orlando WCT,B,1968-02-20,F,Dennis Ralston,Nikola Pilić,,,https://en.wikipedia.org/wiki/1968_World_Championship_Tennis_circuit
+1968,Macon,B,1968-02-20,F,Jan Leschly,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Kingston,B,1968-02-26,F,Tom Okker,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Tulsa WCT,B,1968-02-27,F,Cliff Drysdale,Dennis Ralston,,,https://en.wikipedia.org/wiki/1968_World_Championship_Tennis_circuit
+1968,Barranquilla,B,1968-03-04,F,Tom Okker,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Caracas,B,1968-03-11,F,Marty Riessen,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,São Paulo NTL,B,1968-03-18,F,Rod Laver,Pancho Gonzales,,,https://en.wikipedia.org/wiki/1968_Men%27s_National_Tennis_League
+1968,Curaçao,B,1968-03-18,F,Marty Riessen,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Mexico City,B,1968-03-18,F,Rafael Osuna,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,San Diego WCT,B,1968-03-22,F,Butch Buchholz,Dennis Ralston,,,https://en.wikipedia.org/wiki/1968_World_Championship_Tennis_circuit
+1968,Buenos Aires NTL,B,1968-03-23,F,Rod Laver,Pancho Gonzales,,,https://en.wikipedia.org/wiki/1968_Men%27s_National_Tennis_League
+1968,New York,B,1968-03-25,F,Arthur Ashe,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Rome Parioli,B,1968-03-25,F,Ion Țiriac,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Bogotá NTL,B,1968-03-27,F,Andrés Gimeno,Fred Stolle,,,https://en.wikipedia.org/wiki/1968_Men%27s_National_Tennis_League
+1968,Los Altos Hills WCT,B,1968-03-28,F,Nikola Pilić,Dennis Ralston,,,https://en.wikipedia.org/wiki/1968_World_Championship_Tennis_circuit
+1968,Bakersfield WCT,B,1968-04-01,F,John Newcombe,Cliff Drysdale,,,https://en.wikipedia.org/wiki/1968_World_Championship_Tennis_circuit
+1968,Johannesburg (South African Championships),B,1968-04-01,F,Tom Okker,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,San Juan,B,1968-04-01,F,Mark Cox,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Fresno WCT,B,1968-04-05,F,Butch Buchholz,Tony Roche,,,https://en.wikipedia.org/wiki/1968_World_Championship_Tennis_circuit
+1968,Catania,B,1968-04-08,F,Martin Mulligan,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,St. Petersburg,B,1968-04-08,F,Mike Belkin,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Tampa,B,1968-04-08,F,Manuel Santana,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Hollywood NTL,B,1968-04-10,F,Roy Emerson,Ken Rosewall,,,https://en.wikipedia.org/wiki/1968_Men%27s_National_Tennis_League
+1968,Charlotte,B,1968-04-15,F,Arthur Ashe,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Houston,B,1968-04-15,F,Cliff Richey,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Palermo,B,1968-04-15,F,Ion Țiriac,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Paris NTL,B,1968-04-16,F,Ken Rosewall,Andrés Gimeno,,,https://en.wikipedia.org/wiki/1968_Men%27s_National_Tennis_League
+1968,Wembley NTL (BBC2 World Pro Invitation),B,1968-04-17,F,Rod Laver,Ken Rosewall,,,https://en.wikipedia.org/wiki/1968_Men%27s_National_Tennis_League
+1968,Evansville WCT,B,1968-04-20,F,John Newcombe,Nikola Pilić,,,https://en.wikipedia.org/wiki/1968_World_Championship_Tennis_circuit
+1968,Bournemouth (British Hard Court Championships),B,1968-04-22,F,Ken Rosewall,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Naples,B,1968-04-22,F,Martin Mulligan,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Reggio Calabria,B,1968-04-29,F,Marty Riessen,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Wembley NTL Invitation,B,1968-05-02,F,Rod Laver,Ken Rosewall,,,https://en.wikipedia.org/wiki/1968_Men%27s_National_Tennis_League
+1968,Minneapolis WCT,B,1968-05-04,F,Dennis Ralston,John Newcombe,,,https://en.wikipedia.org/wiki/1968_World_Championship_Tennis_circuit
+1968,Buffalo WCT,B,1968-05-10,F,Butch Buchholz,Dennis Ralston,,,https://en.wikipedia.org/wiki/1968_World_Championship_Tennis_circuit
+1968,New York NTL (Madison Square Garden),B,1968-05-15,F,Rod Laver,Ken Rosewall,,,https://en.wikipedia.org/wiki/1968_Men%27s_National_Tennis_League
+1968,Berlin,B,1968-05-29,F,Manuel Santana,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Sacramento,B,1968-05-29,F,Clark Graebner,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Baltimore WCT,B,1968-05-31,F,Dennis Ralston,Tony Roche,,,https://en.wikipedia.org/wiki/1968_World_Championship_Tennis_circuit
+1968,Manchester,B,1968-06-03,F,Ken Fletcher,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Beckenham,B,1968-06-10,F,Fred Stolle,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Bristol,B,1968-06-10,F,Arthur Ashe,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Lugano,B,1968-06-10,F,Ion Țiriac,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Boston (US Pro Championships),B,1968-06-12,F,Rod Laver,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Barcelona,B,1968-06-17,F,Martin Mulligan,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Paris (French Pro Championships),B,1968-07-07,F,Rod Laver,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Dublin,B,1968-07-08,F,Tom Okker,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Båstad,B,1968-07-08,F,Martin Mulligan,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Indianapolis,B,1968-07-08,F,Jaime Fillol,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Gstaad,B,1968-07-15,F,Cliff Drysdale,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Milwaukee,B,1968-07-15,F,Clark Graebner,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Los Angeles NTL,B,1968-07-17,F,Pancho Gonzales,Rod Laver,,,https://en.wikipedia.org/wiki/1968_Men%27s_National_Tennis_League
+1968,Haverford,B,1968-07-22,F,Arthur Ashe,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Hilversum,B,1968-07-22,F,Robert Maud,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Båstad WCT,B,1968-07-26,F,Dennis Ralston,Nikola Pilić,,,https://en.wikipedia.org/wiki/1968_World_Championship_Tennis_circuit
+1968,South Orange,B,1968-07-29,F,Charlie Pasarell,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Munich,B,1968-07-31,F,Martin Mulligan,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Cannes WCT,B,1968-08-01,F,John Newcombe,Marty Riessen,,,https://en.wikipedia.org/wiki/1968_World_Championship_Tennis_circuit
+1968,Southampton,B,1968-08-05,F,Ron Holmberg,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Binghamton NTL,B,1968-08-09,F,Andrés Gimeno,Fred Stolle,,,https://en.wikipedia.org/wiki/1968_Men%27s_National_Tennis_League
+1968,Newport WCT,B,1968-08-12,F,Marty Riessen,Cliff Drysdale,,,https://en.wikipedia.org/wiki/1968_World_Championship_Tennis_circuit
+1968,Kitzbühel,B,1968-08-12,F,Martin Mulligan,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Fort Worth NTL,B,1968-08-15,F,Ken Rosewall,Andrés Gimeno,,,https://en.wikipedia.org/wiki/1968_Men%27s_National_Tennis_League
+1968,Boston (US Pro / Longwood),B,1968-08-17,F,Arthur Ashe,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Los Angeles (Pacific Southwest),B,1968-09-14,F,Rod Laver,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Berkeley,B,1968-09-22,F,Stan Smith,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Pretoria WCT,B,1968-09-26,F,John Newcombe,Tony Roche,,,https://en.wikipedia.org/wiki/1968_World_Championship_Tennis_circuit
+1968,Midland NTL,B,1968-09-27,F,Pancho Gonzales,Roy Emerson,,,https://en.wikipedia.org/wiki/1968_Men%27s_National_Tennis_League
+1968,Johannesburg WCT,B,1968-10-02,F,Tony Roche,Butch Buchholz,,,https://en.wikipedia.org/wiki/1968_World_Championship_Tennis_circuit
+1968,La Jolla,B,1968-10-02,F,Stan Smith,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Corpus Christi NTL,B,1968-10-04,F,Rod Laver,Andrés Gimeno,,,https://en.wikipedia.org/wiki/1968_Men%27s_National_Tennis_League
+1968,Durban WCT,B,1968-10-06,F,John Newcombe,Tony Roche,,,https://en.wikipedia.org/wiki/1968_World_Championship_Tennis_circuit
+1968,East London WCT,B,1968-10-09,F,John Newcombe,Cliff Drysdale,,,https://en.wikipedia.org/wiki/1968_World_Championship_Tennis_circuit
+1968,Port Elizabeth WCT,B,1968-10-10,F,Roger Taylor,Tony Roche,,,https://en.wikipedia.org/wiki/1968_World_Championship_Tennis_circuit
+1968,Cape Town WCT,B,1968-10-11,F,Tony Roche,Cliff Drysdale,,,https://en.wikipedia.org/wiki/1968_World_Championship_Tennis_circuit
+1968,Kimberley WCT,B,1968-10-16,F,John Newcombe,Tony Roche,,,https://en.wikipedia.org/wiki/1968_World_Championship_Tennis_circuit
+1968,São Paulo NTL 2,B,1968-10-21,F,Rod Laver,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,La Paz NTL,B,1968-10-27,F,Rod Laver,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Lima NTL,B,1968-10-31,F,Fred Stolle,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Buenos Aires,B,1968-11-04,F,Roy Emerson,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Vienna WCT,B,1968-11-07,F,Tony Roche,John Newcombe,,,https://en.wikipedia.org/wiki/1968_World_Championship_Tennis_circuit
+1968,London,B,1968-11-11,F,Bob Hewitt,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Wembley,B,1968-11-15,F,Ken Rosewall,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,London 3,B,1968-11-21,F,Stan Smith,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Adelaide,B,1968-11-23,F,Bill Bowrey,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,New York 3,B,1968-11-28,F,Tony Roche,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Nashville,B,1968-12-07,F,Rod Laver,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,Brisbane,B,1968-12-09,F,Arthur Ashe,,,,https://www.atptour.com/en/scores/results-archive?year=1968
+1968,New Orleans,B,1968-12-27,F,Cliff Richey,,,,https://www.atptour.com/en/scores/results-archive?year=1968

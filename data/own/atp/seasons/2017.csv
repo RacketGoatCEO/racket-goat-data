@@ -1,0 +1,112 @@
+year,event,tier,date,round,winner,loser,winner_seed,loser_seed,source
+2017,Doha,B,2017-01-02,F,Novak Djokovic,Andy Murray,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Chennai,B,2017-01-02,F,Roberto Bautista Agut,Daniil Medvedev,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Brisbane,B,2017-01-02,F,Grigor Dimitrov,Kei Nishikori,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Auckland,B,2017-01-09,F,Jack Sock,João Sousa,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Sydney,B,2017-01-09,F,Gilles Müller,Daniel Evans,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Australian Open,G,2017-01-16,F,Roger Federer,Rafael Nadal,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Australian Open,G,2017-01-16,SF,,Stan Wawrinka,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Australian Open,G,2017-01-16,SF,,Grigor Dimitrov,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Australian Open,G,2017-01-16,QF,,Mischa Zverev,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Australian Open,G,2017-01-16,QF,,Jo-Wilfried Tsonga,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Australian Open,G,2017-01-16,QF,,Milos Raonic,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Australian Open,G,2017-01-16,QF,,David Goffin,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Montpellier,B,2017-02-06,F,Alexander Zverev,Richard Gasquet,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Sofia,B,2017-02-06,F,Grigor Dimitrov,David Goffin,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Quito,B,2017-02-06,F,Víctor Estrella Burgos,Paolo Lorenzi,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Rotterdam,A,2017-02-13,F,Jo-Wilfried Tsonga,David Goffin,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Memphis,B,2017-02-13,F,Ryan Harrison,Nikoloz Basilashvili,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Buenos Aires,B,2017-02-13,F,Alexandr Dolgopolov,Kei Nishikori,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Rio de Janeiro,A,2017-02-20,F,Dominic Thiem,Pablo Carreño Busta,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Marseille,B,2017-02-20,F,Jo-Wilfried Tsonga,Lucas Pouille,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Delray Beach,B,2017-02-20,F,Jack Sock,Milos Raonic,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Dubai,A,2017-02-27,F,Andy Murray,Fernando Verdasco,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Acapulco,A,2017-02-27,F,Sam Querrey,Rafael Nadal,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,São Paulo,B,2017-02-27,F,Pablo Cuevas,Albert Ramos Viñolas,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Indian Wells,M,2017-03-06,F,Roger Federer,Stan Wawrinka,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Indian Wells,M,2017-03-06,SF,,Pablo Carreño Busta,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Indian Wells,M,2017-03-06,SF,,Jack Sock,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Miami,M,2017-03-20,F,Roger Federer,Rafael Nadal,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Miami,M,2017-03-20,SF,,Nick Kyrgios,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Miami,M,2017-03-20,SF,,Fabio Fognini,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Houston,B,2017-04-10,F,Steve Johnson,Thomaz Bellucci,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Marrakesh,B,2017-04-10,F,Borna Ćorić,Philipp Kohlschreiber,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Monte Carlo,M,2017-04-17,F,Rafael Nadal,Albert Ramos Viñolas,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Monte Carlo,M,2017-04-17,SF,,Lucas Pouille,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Monte Carlo,M,2017-04-17,SF,,David Goffin,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Barcelona,A,2017-04-24,F,Rafael Nadal,Dominic Thiem,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Budapest,B,2017-04-24,F,Lucas Pouille,Aljaž Bedene,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Estoril,B,2017-05-01,F,Pablo Carreño Busta,Gilles Müller,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Munich,B,2017-05-01,F,Alexander Zverev,Guido Pella,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Istanbul,B,2017-05-01,F,Marin Čilić,Milos Raonic,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Madrid,M,2017-05-08,F,Rafael Nadal,Dominic Thiem,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Madrid,M,2017-05-08,SF,,Pablo Cuevas,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Madrid,M,2017-05-08,SF,,Novak Djokovic,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Rome,M,2017-05-15,F,Alexander Zverev,Novak Djokovic,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Rome,M,2017-05-15,SF,,John Isner,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Rome,M,2017-05-15,SF,,Dominic Thiem,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Geneva,B,2017-05-22,F,Stan Wawrinka,Mischa Zverev,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Lyon,B,2017-05-22,F,Jo-Wilfried Tsonga,Tomáš Berdych,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,French Open,G,2017-05-29,F,Rafael Nadal,Stan Wawrinka,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,French Open,G,2017-05-29,SF,,Andy Murray,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,French Open,G,2017-05-29,SF,,Dominic Thiem,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,French Open,G,2017-05-29,QF,,Kei Nishikori,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,French Open,G,2017-05-29,QF,,Marin Čilić,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,French Open,G,2017-05-29,QF,,Pablo Carreño Busta,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,French Open,G,2017-05-29,QF,,Novak Djokovic,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Stuttgart,B,2017-06-12,F,Lucas Pouille,Feliciano López,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,'s-Hertogenbosch,B,2017-06-12,F,Gilles Müller,Ivo Karlović,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Halle,A,2017-06-19,F,Roger Federer,Alexander Zverev,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Queen's Club,A,2017-06-19,F,Feliciano López,Marin Čilić,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Eastbourne,B,2017-06-26,F,Novak Djokovic,Gaël Monfils,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Antalya,B,2017-06-26,F,Yūichi Sugita,Adrian Mannarino,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Wimbledon,G,2017-07-03,F,Roger Federer,Marin Čilić,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Wimbledon,G,2017-07-03,SF,,Sam Querrey,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Wimbledon,G,2017-07-03,SF,,Tomáš Berdych,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Wimbledon,G,2017-07-03,QF,,Andy Murray,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Wimbledon,G,2017-07-03,QF,,Gilles Müller,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Wimbledon,G,2017-07-03,QF,,Milos Raonic,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Wimbledon,G,2017-07-03,QF,,Novak Djokovic,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Newport,B,2017-07-17,F,John Isner,Matthew Ebden,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Båstad,B,2017-07-17,F,David Ferrer,Alexandr Dolgopolov,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Umag,B,2017-07-17,F,Andrey Rublev,Paolo Lorenzi,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Hamburg,A,2017-07-24,F,Leonardo Mayer,Florian Mayer,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Atlanta,B,2017-07-24,F,John Isner,Ryan Harrison,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Gstaad,B,2017-07-24,F,Fabio Fognini,Yannick Hanfmann,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Washington,A,2017-07-31,F,Alexander Zverev,Kevin Anderson,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Los Cabos,B,2017-07-31,F,Sam Querrey,Thanasi Kokkinakis,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Kitzbühel,B,2017-07-31,F,Philipp Kohlschreiber,João Sousa,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Canada,M,2017-08-07,F,Alexander Zverev,Roger Federer,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Canada,M,2017-08-07,SF,,Denis Shapovalov,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Canada,M,2017-08-07,SF,,Robin Haase,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Cincinnati,M,2017-08-14,F,Grigor Dimitrov,Nick Kyrgios,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Cincinnati,M,2017-08-14,SF,,David Ferrer,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Cincinnati,M,2017-08-14,SF,,John Isner,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Winston-Salem,B,2017-08-21,F,Roberto Bautista Agut,Damir Džumhur,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,US Open,G,2017-08-28,F,Rafael Nadal,Kevin Anderson,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,US Open,G,2017-08-28,SF,,Juan Martín del Potro,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,US Open,G,2017-08-28,SF,,Pablo Carreño Busta,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,US Open,G,2017-08-28,QF,,Andrey Rublev,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,US Open,G,2017-08-28,QF,,Roger Federer,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,US Open,G,2017-08-28,QF,,Sam Querrey,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,US Open,G,2017-08-28,QF,,Diego Schwartzman,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,St. Petersburg,B,2017-09-18,F,Damir Džumhur,Fabio Fognini,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Metz,B,2017-09-18,F,Peter Gojowczyk,Benoît Paire,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Chengdu,B,2017-09-25,F,Denis Istomin,Marcos Baghdatis,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Shenzhen,B,2017-09-25,F,David Goffin,Alexandr Dolgopolov,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Beijing,A,2017-10-02,F,Rafael Nadal,Nick Kyrgios,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Tokyo,A,2017-10-02,F,David Goffin,Adrian Mannarino,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Shanghai,M,2017-10-09,F,Roger Federer,Rafael Nadal,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Shanghai,M,2017-10-09,SF,,Marin Čilić,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Shanghai,M,2017-10-09,SF,,Juan Martín del Potro,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Moscow,B,2017-10-16,F,Damir Džumhur,Ričardas Berankis,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Antwerp,B,2017-10-16,F,Jo-Wilfried Tsonga,Diego Schwartzman,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Stockholm,B,2017-10-16,F,Juan Martín del Potro,Grigor Dimitrov,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Vienna,A,2017-10-23,F,Lucas Pouille,Jo-Wilfried Tsonga,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Basel,A,2017-10-23,F,Roger Federer,Juan Martín del Potro,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Paris,M,2017-10-30,F,Jack Sock,Filip Krajinović,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Paris,M,2017-10-30,SF,,John Isner,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,Paris,M,2017-10-30,SF,,Julien Benneteau,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,ATP Finals,F,2017-11-13,F,Grigor Dimitrov,David Goffin,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,ATP Finals,F,2017-11-13,SF,,Jack Sock,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
+2017,ATP Finals,F,2017-11-13,SF,,Roger Federer,,,https://en.wikipedia.org/wiki/2017_ATP_World_Tour
